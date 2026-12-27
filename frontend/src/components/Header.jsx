@@ -1,5 +1,5 @@
 import React from 'react';
-import { Bookmark, Clock, Download, FileCheck2, HelpCircle } from 'lucide-react';
+import { Bookmark, Clock, Download, FileCheck2, HelpCircle, Mail } from 'lucide-react';
 import { formatearFechaActualizacion } from '../utils/formatters';
 
 export function Header({
@@ -67,6 +67,15 @@ export function Header({
               <span className="hidden md:inline">¿Para qué sirve?</span>
             </button>
           )}
+
+          <a
+            href="#ayuda-ofertas"
+            title="¿Necesitas ayuda con un pliego o una oferta?"
+            className="hidden items-center gap-1.5 rounded-xl border border-blue-200/80 bg-blue-50/70 px-3 py-2 text-xs font-semibold text-blue-700 transition hover:border-blue-300 hover:bg-blue-100/70 lg:inline-flex"
+          >
+            <Mail className="h-3.5 w-3.5" />
+            ¿Ayuda con un pliego?
+          </a>
 
           {/* Pestañas Todas / Mis guardadas */}
           <nav

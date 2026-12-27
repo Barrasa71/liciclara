@@ -6,11 +6,19 @@ import {
   Clock,
   ExternalLink,
   Hash,
+  Mail,
   MapPin,
+  MessageCircle,
+  Sparkles,
   Tag,
   X,
 } from 'lucide-react';
 import { obtenerEstiloCategoria } from '../constants/categorias';
+import {
+  construirEnlaceEmail,
+  construirEnlaceWhatsapp,
+  tieneWhatsappActivo,
+} from '../constants/contacto';
 import {
   esContratoMenor,
   formatearEuros,
@@ -38,6 +46,9 @@ export function LicitacionDetailModal({
   const estiloCat = obtenerEstiloCategoria(licitacion.categoria);
   const plazo = obtenerInfoPlazo(licitacion.fecha_limite);
   const contratoMenor = esContratoMenor(licitacion);
+  const whatsappActivo = tieneWhatsappActivo();
+  const mailHref = construirEnlaceEmail(licitacion);
+  const waHref = construirEnlaceWhatsapp(licitacion);
   const importeTexto =
     licitacion.importe !== null && licitacion.importe !== undefined
       ? formatearEuros(licitacion.importe)
@@ -190,6 +201,42 @@ export function LicitacionDetailModal({
               </div>
             </div>
           )}
+
+          {/* Bloque contextual de ayuda con el pliego */}
+          <div className="rounded-xl border border-blue-200/80 bg-blue-50/60 p-4">
+            <div className="flex items-start gap-2.5">
+              <Sparkles className="mt-0.5 h-4 w-4 shrink-0 text-blue-600" />
+              <div className="flex-1">
+                <p className="text-sm font-semibold text-slate-900">
+                  ¿Necesitas ayuda para revisar este pliego o presentar la oferta?
+                </p>
+                <p className="mt-1 text-xs leading-relaxed text-slate-600">
+                  Escríbenos con los datos de este expediente ya rellenados y te orientamos
+                  sin compromiso sobre requisitos, solvencia y documentación.
+                </p>
+                <div className="mt-3 flex flex-wrap gap-2">
+                  {whatsappActivo && (
+                    <a
+                      href={waHref}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-600 px-3.5 py-2 text-xs font-semibold text-white shadow-sm transition hover:bg-emerald-700"
+                    >
+                      <MessageCircle className="h-3.5 w-3.5" />
+                      Consultar por WhatsApp
+                    </a>
+                  )}
+                  <a
+                    href={mailHref}
+                    className="inline-flex items-center gap-1.5 rounded-xl border border-blue-200 bg-white px-3.5 py-2 text-xs font-semibold text-blue-700 shadow-sm transition hover:border-blue-300 hover:bg-blue-50"
+                  >
+                    <Mail className="h-3.5 w-3.5" />
+                    Consultar por correo
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
 
         {/* Pie del modal */}

@@ -6,9 +6,16 @@ import {
   Clock,
   ExternalLink,
   Info,
+  Mail,
   MapPin,
+  MessageCircle,
 } from 'lucide-react';
 import { obtenerEstiloCategoria } from '../constants/categorias';
+import {
+  construirEnlaceEmail,
+  construirEnlaceWhatsapp,
+  tieneWhatsappActivo,
+} from '../constants/contacto';
 import {
   esContratoMenor,
   formatearEuros,
@@ -25,6 +32,10 @@ export function LicitacionCard({
   const estiloCat = obtenerEstiloCategoria(licitacion.categoria);
   const plazo = obtenerInfoPlazo(licitacion.fecha_limite);
   const contratoMenor = esContratoMenor(licitacion);
+  const whatsappActivo = tieneWhatsappActivo();
+  const enlaceAyudaHref = whatsappActivo
+    ? construirEnlaceWhatsapp(licitacion)
+    : construirEnlaceEmail(licitacion);
 
   const importeTexto =
     licitacion.importe !== null && licitacion.importe !== undefined
@@ -150,7 +161,22 @@ export function LicitacionCard({
           </div>
         </div>
 
-        <div className="flex items-center gap-2">
+        <div className="flex flex-wrap items-center gap-2">
+          <a
+            href={enlaceAyudaHref}
+            target={whatsappActivo ? '_blank' : undefined}
+            rel={whatsappActivo ? 'noopener noreferrer' : undefined}
+            title="Consúltanos si necesitas ayuda para revisar el pliego o preparar esta oferta"
+            className="inline-flex items-center gap-1 rounded-xl border border-blue-200/80 bg-blue-50/70 px-2.5 py-2 text-xs font-medium text-blue-700 transition hover:border-blue-300 hover:bg-blue-100/70"
+          >
+            {whatsappActivo ? (
+              <MessageCircle className="h-3.5 w-3.5" />
+            ) : (
+              <Mail className="h-3.5 w-3.5" />
+            )}
+            ¿Te ayudamos?
+          </a>
+
           <button
             type="button"
             onClick={() => onVerDetalle(licitacion)}

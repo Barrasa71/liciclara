@@ -4,6 +4,7 @@ import { EmptyState } from './components/EmptyState';
 import { FilterBar } from './components/FilterBar';
 import { Footer } from './components/Footer';
 import { Header } from './components/Header';
+import { HelpServiceSection } from './components/HelpServiceSection';
 import { HeroIntro } from './components/HeroIntro';
 import { InfoSection } from './components/InfoSection';
 import { KpiBar } from './components/KpiBar';
@@ -432,6 +433,9 @@ export default function App() {
             )}
           </>
         )}
+
+        {/* Servicio de ayuda con pliegos y ofertas */}
+        <HelpServiceSection />
 
         {/* Guía breve para visitantes nuevos */}
         <InfoSection />
