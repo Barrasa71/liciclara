@@ -1,7 +1,7 @@
 {
-  "generado_en": "2026-12-27T19:35:06+01:00",
+  "generado_en": "2026-12-28T17:44:21+00:00",
   "fuente": "placsp_atom",
-  "total": 436,
+  "total": 570,
   "licitaciones": [
     {
       "id": "26EXMA-032",
@@ -23,6 +23,44 @@
       "fecha_limite": "2026-12-28",
       "estado": "Abierta",
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=XhxokvqJ0iOdkQsA7ROvsg%3D%3D"
+    },
+    {
+      "id": "CONTR 2026 0000399835",
+      "titulo": "00338/ise/2026/hu servicio transporte escolar con vehículos mas de 9 plazas",
+      "resumen": "",
+      "organismo": "Agencia Pública Andaluza de Educación",
+      "municipio": "",
+      "provincia": "Huelva",
+      "importe": 6319071.48,
+      "importe_formateado": "6.319.071,48 €",
+      "iva_incluido": false,
+      "cpv": [
+        "60130000"
+      ],
+      "categoria": "Transporte y logística",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2026-12-28",
+      "estado": "Abierta",
+      "url_oficial": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1039461"
+    },
+    {
+      "id": "2026AKN20006",
+      "titulo": "Control de accesos, socorrismo, servicio de impartición de actividades físicas, coordinación y dirección de programas, actividades y servicios, asesoramiento a la dirección técnica del Servicio Municipal de Actividad Física y deportes, servicio de orientación a la actividad física y servicios administrativos en las instalaciones deportivas municipales del Ayuntamiento.",
+      "resumen": "",
+      "organismo": "Ayuntamiento de Andoain-Pleno Municipal",
+      "municipio": "",
+      "provincia": "Gipuzkoa",
+      "importe": 2007918.24,
+      "importe_formateado": "2.007.918,24 €",
+      "iva_incluido": false,
+      "cpv": [
+        "92600000"
+      ],
+      "categoria": "Servicios profesionales",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2026-12-28",
+      "estado": "Abierta",
+      "url_oficial": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso767376/es_doc/index.html"
     },
     {
       "id": "DEPU_FI/2026/O/061",
@@ -168,6 +206,26 @@
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=eqhdqP2w2JiOUi78BmzhOQ%3D%3D"
     },
     {
+      "id": "CONTR 2026 0000358564",
+      "titulo": "Acuerdo marco con un único empresario de suministro de papel para los oojj",
+      "resumen": "",
+      "organismo": "Delegación Territorial de Justicia, Administración Local y Función Pública en Málaga",
+      "municipio": "",
+      "provincia": "Málaga",
+      "importe": 501216.61,
+      "importe_formateado": "501.216,61 €",
+      "iva_incluido": false,
+      "cpv": [
+        "30197630",
+        "30197643"
+      ],
+      "categoria": "Suministros",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2026-12-29",
+      "estado": "Abierta",
+      "url_oficial": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1039573"
+    },
+    {
       "id": "215/2026",
       "titulo": "Reparación de urbanización de la Plaza Obispo Peña",
       "resumen": "",
@@ -250,7 +308,7 @@
     },
     {
       "id": "PAS 13/2026",
-      "titulo": "El objeto del contrato es el suministro de una licencia de uso indefinido de una aplicación informática especializada en la gestión integral de biobancos y colecciones de muestras biológicas, destinada al Biobanco de la Fundación para la investigación Biomédica del Hospital Universitario de La Princesa, así como los servicios necesarios para su instalación, configuración, implantación, puesta en funcionamiento, formación de usuarios, asistencia en la migración de datos y soporte técnico. Asimismo, se entenderá incluido en el objeto de la contratación el servicio de mantenimiento de la licencia, por un período de doce (12) meses, computado desde la fecha de su activación. La solución deberá permitir la gestión centralizada y trazable de donantes, muestras biológicas, consentimientos informados, procesos, almacenamiento, incidencias, documentación y solicitudes de cesión de muestras, garantizando la seguridad, integridad y confidencialidad de la información, con el fin de optimizar los procesos de gestión del Biobanco y facilitar el desarrollo de sus actividades de apoyo a la investigación biomédica.&nbsp;",
+      "titulo": "El objeto del contrato es el suministro de una licencia de uso indefinido de una aplicación informática especializada en la gestión integral de biobancos y colecciones de muestras biológicas, destinada al Biobanco de la Fundación para la investigación Biomédica del Hospital Universitario de La Princesa, así como los servicios necesarios para su instalación, configuración, implantación, puesta en funcionamiento, formación de usuarios, asistencia en la migración de datos y soporte técnico. Asimismo, se entenderá incluido en el objeto de la contratación el servicio de mantenimiento de la licencia, por un período de doce (12) meses, computado desde la fecha de su activación. La solución deberá permitir la gestión centralizada y trazable de donantes, muestras biológicas, consentimientos informados, procesos, almacenamiento, incidencias, documentación y solicitudes de cesión de muestras, garantizando la seguridad, integridad y confidencialidad de la información, con el fin de optimizar los procesos de gestión del Biobanco y facilitar el desarrollo de sus actividades de apoyo a la investigación biomédica.",
       "resumen": "",
       "organismo": "Fundación para la Investigación Biomédica del Hospital de La Princesa",
       "municipio": "",
@@ -288,6 +346,46 @@
       "fecha_limite": "2027-01-04",
       "estado": "Abierta",
       "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/63726c76-dd78-4f72-b7f1-56ebdfb4d530/300982396"
+    },
+    {
+      "id": "B910-2026-00004",
+      "titulo": "Obrasde mejora de la envolvente térmica y de la eficiencia energética de Ibarretxe Kultur Etxea",
+      "resumen": "",
+      "organismo": "Ayuntamiento de Iurreta -Alcaldía",
+      "municipio": "",
+      "provincia": "Bizkaia",
+      "importe": 257746.97,
+      "importe_formateado": "257.746,97 €",
+      "iva_incluido": false,
+      "cpv": [
+        "45261900"
+      ],
+      "categoria": "Reformas y obras",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-04",
+      "estado": "Abierta",
+      "url_oficial": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expgebizkaia3762989/es_doc/index.html"
+    },
+    {
+      "id": "32-2026",
+      "titulo": "Servicio de limpieza y gestión de residuos de SIRUSA, que comprende la limpieza de los edificios y equipamientos anexas",
+      "resumen": "",
+      "organismo": "Servei d'Incineració de Residus Urbans, SA",
+      "municipio": "",
+      "provincia": "Tarragona",
+      "importe": 78577.71,
+      "importe_formateado": "78.577,71 €",
+      "iva_incluido": false,
+      "cpv": [
+        "90911200",
+        "90911300",
+        "90910000"
+      ],
+      "categoria": "Limpieza y mantenimiento",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-04",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/5020d117-a50c-40cd-a767-0a5f8fd1038b/300981491"
     },
     {
       "id": "DSA-639/2026",
@@ -383,6 +481,44 @@
       "fecha_limite": "2027-01-07",
       "estado": "Abierta",
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Ifg2ct3KvjoaF6cS8TCh%2FA%3D%3D"
+    },
+    {
+      "id": "2026-068591",
+      "titulo": "Obras de reurbanización de Zorrozgoiti 5-Carretera Zorrotxa-Kastrexana 95",
+      "resumen": "",
+      "organismo": "Ayuntamiento de Bilbao-Junta de Gobierno de la Villa de Bilbao",
+      "municipio": "",
+      "provincia": "Bizkaia",
+      "importe": 1418232.87,
+      "importe_formateado": "1.418.232,87 €",
+      "iva_incluido": false,
+      "cpv": [
+        "45233200"
+      ],
+      "categoria": "Reformas y obras",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-07",
+      "estado": "Abierta",
+      "url_oficial": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso766093/es_doc/index.html"
+    },
+    {
+      "id": "2026ZAUN0086",
+      "titulo": "Suministro, instalación y asistencia técnica de medios audiovisuales para actividades organizadas por el Ayuntamiento",
+      "resumen": "",
+      "organismo": "Ayuntamiento de Irun -Junta de Gobierno Local",
+      "municipio": "",
+      "provincia": "Gipuzkoa",
+      "importe": 638980.72,
+      "importe_formateado": "638.980,72 €",
+      "iva_incluido": false,
+      "cpv": [
+        "32300000"
+      ],
+      "categoria": "Informática y tecnología",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-07",
+      "estado": "Abierta",
+      "url_oficial": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso769358/es_doc/index.html"
     },
     {
       "id": "90/26",
@@ -549,6 +685,25 @@
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=EeKlkOeIoGMwYTJJ03sHog%3D%3D"
     },
     {
+      "id": "MN102612.003",
+      "titulo": "Asistencia técnica para la elaboración del estudio hidrológico, geotécnico, geomorfológico y documento de síntesis de medidas de remediación ante situaciones de inundabilidad del río Castaños-Galindo (Barakaldo)",
+      "resumen": "",
+      "organismo": "Ayuntamiento de Barakaldo-Alcalde",
+      "municipio": "",
+      "provincia": "Bizkaia",
+      "importe": 67000.0,
+      "importe_formateado": "67.000 €",
+      "iva_incluido": false,
+      "cpv": [
+        "71313000"
+      ],
+      "categoria": "Servicios profesionales",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-07",
+      "estado": "Abierta",
+      "url_oficial": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso776988/es_doc/index.html"
+    },
+    {
       "id": "3139736W",
       "titulo": "Servicio de mantenimiento de ascensores y aparatos elevadores municipales",
       "resumen": "",
@@ -585,6 +740,52 @@
       "fecha_limite": "2027-01-07",
       "estado": "Abierta",
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=HnZRNSLaeJh9PLkba5eRog%3D%3D"
+    },
+    {
+      "id": "2026/17",
+      "titulo": "Servicios de gestión contable del área de Economía y Finanzas de la Entidad Pública Empresarial Donostia Kultura, Victoria Eugenia Antzokia, S.A. y San Telmo Museoa, S.A.",
+      "resumen": "",
+      "organismo": "Donostia Kultura-Director gerente",
+      "municipio": "",
+      "provincia": "Gipuzkoa",
+      "importe": 51600.0,
+      "importe_formateado": "51.600 €",
+      "iva_incluido": false,
+      "cpv": [
+        "79200000"
+      ],
+      "categoria": "Servicios profesionales",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-07",
+      "estado": "Abierta",
+      "url_oficial": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso776977/es_doc/index.html"
+    },
+    {
+      "id": "EG 58/2026 (24208/2026)",
+      "titulo": "Contrato administrativo de servicios de asistencia técnica para la realización de los trabajos de vigilancia, control y de coordinación de seguridad y salud durante la ejecución de las obras del \"Proyecto para asfaltado de varias calles, intervención Plan de Asfaltado II en Arroyomolinos (Madrid)\"",
+      "resumen": "",
+      "organismo": "Junta de Gobierno del Ayuntamiento de Arroyomolinos",
+      "municipio": "Arroyomolinos",
+      "provincia": "Madrid",
+      "importe": 51050.0,
+      "importe_formateado": "51.050 €",
+      "iva_incluido": false,
+      "cpv": [
+        "71000000",
+        "71317200",
+        "71520000",
+        "71248000",
+        "71310000",
+        "71356100",
+        "71540000",
+        "71300000",
+        "71247000"
+      ],
+      "categoria": "Servicios profesionales",
+      "fecha_publicacion": "2026-12-27",
+      "fecha_limite": "2027-01-07",
+      "estado": "Abierta",
+      "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=sWeNlUvg4O62gkLQ8TeYKA%3D%3D"
     },
     {
       "id": "59/2026",
@@ -685,6 +886,45 @@
       "url_oficial": "https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=26122309310024EF1F54"
     },
     {
+      "id": "CAG-2027-2",
+      "titulo": "Servei de suport a la regulació, ordenació i gestió operativa dels accessos de la vall de Sadernes-Sant Aniol",
+      "resumen": "",
+      "organismo": "Consorci per a la protecció i la gestió de l'espai d'interès natural de l'Alta Garrotxa",
+      "municipio": "",
+      "provincia": "Girona",
+      "importe": 30750.0,
+      "importe_formateado": "30.750 €",
+      "iva_incluido": false,
+      "cpv": [
+        "63712700"
+      ],
+      "categoria": "Transporte y logística",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-07",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/b0d6dead-caff-418e-9e0e-14a48e1225ca/300980585"
+    },
+    {
+      "id": "N774260092",
+      "titulo": "Contractació mixta del servei integral de control horari com a eina de control i gestió del personal de l’Ajuntament de Barberà del Vallès, i el portal de l'empleat/da públic i el subministrament del programari, que junt amb la seva codificació, figura a l'apartat A) del quadre de característiques annex (Annex 1). A la licitació i execució del contracte regiran, a més de la normativa legal aplicable, el Plec de clàusules administratives particulars i el Plec de prescripcions tècniques (Annex 2).",
+      "resumen": "",
+      "organismo": "Ajuntament de Barberà del Vallès",
+      "municipio": "",
+      "provincia": "Barcelona",
+      "importe": 28452.56,
+      "importe_formateado": "28.452,56 €",
+      "iva_incluido": false,
+      "cpv": [
+        "35125200",
+        "72268000"
+      ],
+      "categoria": "Suministros",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-07",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/ebb5ba98-d137-4601-8877-1d9597172960/300977280"
+    },
+    {
       "id": "110/2026",
       "titulo": "Servei de manteniment de les escales mecàniques situades al carrer de Sant Magí d'Igualada i el seu sistema de control a distància",
       "resumen": "",
@@ -722,6 +962,25 @@
       "fecha_limite": "2027-01-07",
       "estado": "Abierta",
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=wmLtW0QxFBszjChw4z%2FXvw%3D%3D"
+    },
+    {
+      "id": "16/2026",
+      "titulo": "Servei de \"Consolidació de la governança i del model de gestió tècnica del Consorci del Segrià Sud\" (programa de suport i acompanyament a la planificació estratègica - Servei Públic d'ocupació de Catalunya - convocatòria 2026).",
+      "resumen": "",
+      "organismo": "Consorci del Segrià sud",
+      "municipio": "",
+      "provincia": "Lleida",
+      "importe": 21404.96,
+      "importe_formateado": "21.404,96 €",
+      "iva_incluido": false,
+      "cpv": [
+        "71356200"
+      ],
+      "categoria": "Servicios profesionales",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-07",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/deb1f77f-d670-4814-a749-454cc5349bad/300980806"
     },
     {
       "id": "06-26 PAS Suministro Módulos WC",
@@ -763,6 +1022,25 @@
       "fecha_limite": "2027-01-07",
       "estado": "Abierta",
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=R6oBO47930SKeVWTb9Scog%3D%3D"
+    },
+    {
+      "id": "09-2027",
+      "titulo": "Servei de formació en llengua anglesa per al personal de l'Empresa de Promoció i Localització Industrial de Catalunya, SA (Avançsa)",
+      "resumen": "",
+      "organismo": "Empresa de Promoció i Localització Industrial de Catalunya, SA (AVANÇSA)",
+      "municipio": "",
+      "provincia": "Barcelona",
+      "importe": 11500.0,
+      "importe_formateado": "11.500 €",
+      "iva_incluido": false,
+      "cpv": [
+        "80580000"
+      ],
+      "categoria": "Servicios profesionales",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-07",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/e112916a-db59-4914-82b1-0b607849856f/300981089"
     },
     {
       "id": "10-2027",
@@ -861,6 +1139,44 @@
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=p3yrjpmiqzeHCIsjvJ3rhQ%3D%3D"
     },
     {
+      "id": "1484/2026",
+      "titulo": "Redacción de proyecto, dirección y ejecución de obra para la implantación de una red de calor a baja temperatura basada en un sistema de geointercambio, así como la adecuación necesaria de las salas de calderas, su puesta en servicio, optimización y mantenimiento en los edificios municipales y centro de salud situados en el Parque Latxartegi de Legazpi.",
+      "resumen": "",
+      "organismo": "Ayuntamiento de Legazpi-Pleno",
+      "municipio": "",
+      "provincia": "Gipuzkoa",
+      "importe": 1613000.0,
+      "importe_formateado": "1.613.000 €",
+      "iva_incluido": false,
+      "cpv": [
+        "45251141"
+      ],
+      "categoria": "Reformas y obras",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-08",
+      "estado": "Abierta",
+      "url_oficial": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso769362/es_doc/index.html"
+    },
+    {
+      "id": "A/SUM-021249/2026",
+      "titulo": "Suministro de prótesis valvulares cardíacas, anillos mitrales y dispositivos asociados para el Servicio de Cirugía Cardiaca del Hospital General Universitario Gregorio Marañón",
+      "resumen": "",
+      "organismo": "Hospital General Universitario Gregorio Marañón",
+      "municipio": "",
+      "provincia": "Madrid",
+      "importe": 1199890.0,
+      "importe_formateado": "1.199.890 €",
+      "iva_incluido": false,
+      "cpv": [
+        "33184100"
+      ],
+      "categoria": "Suministros",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-08",
+      "estado": "Abierta",
+      "url_oficial": "https://contratos-publicos.comunidad.madrid/contrato-publico/suministro-protesis-valvulares-cardiacas-anillos-mitrales-dispositivos-asociados"
+    },
+    {
       "id": "PAA-CON-02/2026",
       "titulo": "Ampliación del servicio de promoción turística, cultural y de la actividad económica en el área de influencia del Aeropuerto de Zaragoza",
       "resumen": "",
@@ -919,6 +1235,45 @@
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=2juxiYFQp7J9Zh%2FyRJgM8w%3D%3D"
     },
     {
+      "id": "O-04/25-05",
+      "titulo": "Proyecto 04/25 obras para instalación de sist. de seguridad anti intrusión/cctv en Depósito agua potable Los Miñarros I, Dep. agua potable Los Miñarros II, Dep. agua potable Totana I (El Rulo), Dep. agua potable Totana II (San Jose), redotación de Lorca, Dep. agua potable regulador de Águilas, Dep. agua potable Alhama II y Dep. agua potable campo López (Mu/Varios).",
+      "resumen": "",
+      "organismo": "Comité Ejecutivo de la Mancomunidad de los Canales del Taibilla",
+      "municipio": "Cartagena",
+      "provincia": "Murcia",
+      "importe": 173369.79,
+      "importe_formateado": "173.369,79 €",
+      "iva_incluido": false,
+      "cpv": [
+        "45312200",
+        "35113300"
+      ],
+      "categoria": "Reformas y obras",
+      "fecha_publicacion": "2026-12-27",
+      "fecha_limite": "2027-01-08",
+      "estado": "Abierta",
+      "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2FYk79jnkEDHyoM4us5k4vw%3D%3D"
+    },
+    {
+      "id": "92/26",
+      "titulo": "Suministro de suscripciones del CRM “Salesforce” y su asistencia técnica de mantenimiento.",
+      "resumen": "",
+      "organismo": "Instituto Foral de Bienestar Social-Dirección-Gerencia",
+      "municipio": "",
+      "provincia": "Álava",
+      "importe": 135239.13,
+      "importe_formateado": "135.239,13 €",
+      "iva_incluido": false,
+      "cpv": [
+        "48000000"
+      ],
+      "categoria": "Informática y tecnología",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-08",
+      "estado": "Abierta",
+      "url_oficial": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso771867/es_doc/index.html"
+    },
+    {
       "id": "16/VC-306/26",
       "titulo": "Vigilancia de seguridad de los CAISS de Motilla del Palancar, San Clemente y Tarancón dependientes de la Dirección Provincial del INSS en Cuenca",
       "resumen": "",
@@ -955,6 +1310,26 @@
       "fecha_limite": "2027-01-08",
       "estado": "Abierta",
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=KURkvBwDCKrs%2BnLj3vAg5A%3D%3D"
+    },
+    {
+      "id": "4497/2026",
+      "titulo": "Servei d’execució dels treballs d’obertura i gestió forestal de les franges perimetrals de prevenció d’incendis forestals entre els 25 i els 50 metres de les urbanitzacions de Sant Miquel d’Aro i Vallrepòs, d’acord amb la cartografia incorporada al projecte tècnic. L’actuació correspon als 25 metres exteriors de les franges perimetrals de 50 metres establertes en el plànol de delimitació per a la prevenció d’incendis forestals del municipi, aprovat definitivament el 24 de febrer de 2025, segons certificat 2025/467",
+      "resumen": "",
+      "organismo": "Ajuntament de Santa Cristina d'Aro",
+      "municipio": "",
+      "provincia": "Girona",
+      "importe": 114619.34,
+      "importe_formateado": "114.619,34 €",
+      "iva_incluido": false,
+      "cpv": [
+        "77312000",
+        "77341000"
+      ],
+      "categoria": "Limpieza y mantenimiento",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-08",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/b847b908-85f5-4529-9425-d0d9a0ba1a2f/300975355"
     },
     {
       "id": "5818/2026",
@@ -1051,6 +1426,44 @@
       "fecha_limite": "2027-01-08",
       "estado": "Abierta",
       "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/58f77c7f-1ba4-41f2-b4bf-59e2e4b4e450/300982285"
+    },
+    {
+      "id": "1001_0005-CP02-2026-000057",
+      "titulo": "Suministro e instalación de diverso mobiliario de cocina y electrodomésticos con destino al Parque de Bomberos de Tafalla.",
+      "resumen": "",
+      "organismo": "la jefa de Sección de Contratación y Seguros",
+      "municipio": "",
+      "provincia": "Navarra",
+      "importe": 46060.0,
+      "importe_formateado": "46.060 €",
+      "iva_incluido": false,
+      "cpv": [
+        "39141400"
+      ],
+      "categoria": "Suministros",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-08",
+      "estado": "Abierta",
+      "url_oficial": "https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=2612231433086412564A"
+    },
+    {
+      "id": "OS-28/2026",
+      "titulo": "Serveis de recollida, transport, recompte i ingrés en compte de les caixes i/o saques del punt de recollida de la recaptació de parquímetres d'aparcaments de zona blava i verda del municipi, per a Serveis Ambientals de Castelldefels, SA",
+      "resumen": "",
+      "organismo": "Serveis Ambientals de Castelldefels",
+      "municipio": "",
+      "provincia": "Barcelona",
+      "importe": 46000.0,
+      "importe_formateado": "46.000 €",
+      "iva_incluido": false,
+      "cpv": [
+        "60112000"
+      ],
+      "categoria": "Transporte y logística",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-08",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/a7c3b1df-8e21-4151-8712-a2ceb9941017/300981479"
     },
     {
       "id": "1248/2026",
@@ -1229,10 +1642,48 @@
         "85312000"
       ],
       "categoria": "Servicios profesionales",
-      "fecha_publicacion": "2026-12-24",
+      "fecha_publicacion": "2026-12-23",
       "fecha_limite": "2027-01-11",
       "estado": "Abierta",
-      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/4eedd651-bd21-4e6d-a2f2-bf04ab5b39f3/300982070"
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/4eedd651-bd21-4e6d-a2f2-bf04ab5b39f3/300969323"
+    },
+    {
+      "id": "A/SER-038765/2026",
+      "titulo": "Consiste en la gestión del servicio de mediación intercultural para menores sin referencia familiar en las Residencias Públicas de Protección de Menores de la Comunidad de Madrid, a fin de facilitar su proceso de integración educativa, social, cultural y laboral en la sociedad española. Todo ello, dentro de la configuración de los centros de protección como entornos seguros y de buen trato, a los que se refiere la Ley Orgánica 8/2021, de 4 de junio, de protección integral a la infancia y la adolescencia frente a la violencia (LOPIVI).",
+      "resumen": "",
+      "organismo": "Consejería de Familia, Juventud y Asuntos Sociales",
+      "municipio": "",
+      "provincia": "Madrid",
+      "importe": 1551211.14,
+      "importe_formateado": "1.551.211,14 €",
+      "iva_incluido": false,
+      "cpv": [
+        "85312000"
+      ],
+      "categoria": "Servicios profesionales",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-11",
+      "estado": "Abierta",
+      "url_oficial": "https://contratos-publicos.comunidad.madrid/contrato-publico/mediacion-intercultural-residencias-publicas-proteccion-menores-comunidad-madrid"
+    },
+    {
+      "id": "2026-153",
+      "titulo": "Suministro de bombas de perfusión cardíaca para cirugía cardiovascular para el Hospital Clínic de Barcelona (HCB)",
+      "resumen": "",
+      "organismo": "Consorci Hospital Clínic de Barcelona (HCB)",
+      "municipio": "",
+      "provincia": "Cataluña",
+      "importe": 802905.28,
+      "importe_formateado": "802.905,28 €",
+      "iva_incluido": false,
+      "cpv": [
+        "42122419"
+      ],
+      "categoria": "Suministros",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-11",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/5e78da8a-b04b-4d37-b983-37adec552291/300981343"
     },
     {
       "id": "2026/044908",
@@ -1362,6 +1813,25 @@
       "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/c80474b2-d5ce-4580-ae82-074cd57ee42a/300982318"
     },
     {
+      "id": "CONTR 2026 0000384730",
+      "titulo": "Servicio de vigilancia sin armas urb. ua-1 la dehesa de ronda (málaga)",
+      "resumen": "",
+      "organismo": "Agencia de Vivienda y Rehabilitación de Andalucía (AVRA)",
+      "municipio": "",
+      "provincia": "Málaga",
+      "importe": 122007.37,
+      "importe_formateado": "122.007,37 €",
+      "iva_incluido": false,
+      "cpv": [
+        "79714000"
+      ],
+      "categoria": "Servicios profesionales",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-11",
+      "estado": "Abierta",
+      "url_oficial": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1042790"
+    },
+    {
       "id": "2134106M",
       "titulo": "Construcción edificio multiusos y mirador a ubicar en polígono 17 parcela 87 del término municipal de Villanueva de Sijena.",
       "resumen": "",
@@ -1379,27 +1849,6 @@
       "fecha_limite": "2027-01-11",
       "estado": "Abierta",
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=yqgGlIoqFITs%2BnLj3vAg5A%3D%3D"
-    },
-    {
-      "id": "32-2026",
-      "titulo": "Servicio de limpieza y gestión de residuos de SIRUSA, que comprende la limpieza de los edificios y equipamientos anexas",
-      "resumen": "",
-      "organismo": "Servei d'Incineració de Residus Urbans, SA",
-      "municipio": "",
-      "provincia": "Tarragona",
-      "importe": 78577.71,
-      "importe_formateado": "78.577,71 €",
-      "iva_incluido": false,
-      "cpv": [
-        "90911300",
-        "90910000",
-        "90911200"
-      ],
-      "categoria": "Limpieza y mantenimiento",
-      "fecha_publicacion": "2026-12-24",
-      "fecha_limite": "2027-01-11",
-      "estado": "Abierta",
-      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/5020d117-a50c-40cd-a767-0a5f8fd1038b/300981925"
     },
     {
       "id": "FMV/BSTC/SARA P. AB. 15/2026",
@@ -1422,6 +1871,82 @@
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=rusYeF2W5zpWhbmkna2nXQ%3D%3D"
     },
     {
+      "id": "CONTR 2026 0000416810",
+      "titulo": "322/ise/2026/al servicio rp y df obras ampliación espacios ies jose marín",
+      "resumen": "",
+      "organismo": "Agencia Pública Andaluza de Educación",
+      "municipio": "",
+      "provincia": "Almería",
+      "importe": 73640.42,
+      "importe_formateado": "73.640,42 €",
+      "iva_incluido": false,
+      "cpv": [
+        "71000000"
+      ],
+      "categoria": "Servicios profesionales",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-11",
+      "estado": "Abierta",
+      "url_oficial": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1043171"
+    },
+    {
+      "id": "CR050-26-101",
+      "titulo": "Contratación transitoria del servicio de limpieza de los centros de trabajo de veiasa de la provincia de huelva",
+      "resumen": "",
+      "organismo": "Verificaciones Industriales de Andalucía, S.A. (VEIASA)",
+      "municipio": "",
+      "provincia": "Huelva",
+      "importe": 59980.52,
+      "importe_formateado": "59.980,52 €",
+      "iva_incluido": false,
+      "cpv": [
+        "90910000"
+      ],
+      "categoria": "Limpieza y mantenimiento",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-11",
+      "estado": "Abierta",
+      "url_oficial": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1043239"
+    },
+    {
+      "id": "CR050-26-103",
+      "titulo": "Servicios de los centros de trabajo de veiasa de la provincia de málaga",
+      "resumen": "",
+      "organismo": "Verificaciones Industriales de Andalucía, S.A. (VEIASA)",
+      "municipio": "",
+      "provincia": "Málaga",
+      "importe": 59645.44,
+      "importe_formateado": "59.645,44 €",
+      "iva_incluido": false,
+      "cpv": [
+        "90910000"
+      ],
+      "categoria": "Limpieza y mantenimiento",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-11",
+      "estado": "Abierta",
+      "url_oficial": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1043192"
+    },
+    {
+      "id": "CT350-26-030",
+      "titulo": "Contratación transitoria para la Prestación de Servicios de Mantenimiento Correctivo de Maquinaria Fija (excepto equipos marca MAHA)",
+      "resumen": "",
+      "organismo": "Verificaciones Industriales de Andalucía, S.A. (VEIASA)",
+      "municipio": "",
+      "provincia": "Andalucía",
+      "importe": 59393.1,
+      "importe_formateado": "59.393,10 €",
+      "iva_incluido": false,
+      "cpv": [
+        "50530000"
+      ],
+      "categoria": "Limpieza y mantenimiento",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-11",
+      "estado": "Abierta",
+      "url_oficial": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1043248"
+    },
+    {
       "id": "1510/2026",
       "titulo": "Obras de modificación y sustitución del sistema de climatización del auditorio municipal Gabriel Aracil",
       "resumen": "",
@@ -1440,6 +1965,25 @@
       "fecha_limite": "2027-01-11",
       "estado": "Abierta",
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=nV%2B34Zl9MgJ%2BF6L2uCfUWg%3D%3D"
+    },
+    {
+      "id": "8363_1/2026",
+      "titulo": "Licitación obras de renovación de la cubierta de la casa concejil de Baríndano.",
+      "resumen": "",
+      "organismo": "JUNTA CONCEJIL DE BARINDANO",
+      "municipio": "",
+      "provincia": "Navarra",
+      "importe": 57505.03,
+      "importe_formateado": "57.505,03 €",
+      "iva_incluido": false,
+      "cpv": [
+        "45261000"
+      ],
+      "categoria": "Reformas y obras",
+      "fecha_publicacion": "2026-12-28",
+      "fecha_limite": "2027-01-11",
+      "estado": "Abierta",
+      "url_oficial": "https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=2612272120300FE6B905"
     },
     {
       "id": "1403-000111/202",
@@ -1481,6 +2025,25 @@
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2FNlrArKHR9O8ebB%2FXTwy0A%3D%3D"
     },
     {
+      "id": "2026ENP001",
+      "titulo": "Servicios de consultoría especializada para el desarrollo del Programa Tolosaldea Digitala",
+      "resumen": "",
+      "organismo": "Tolosaldea Garatzen, S.A.-Consejo de Administración de la Sociedad",
+      "municipio": "",
+      "provincia": "Gipuzkoa",
+      "importe": 53000.0,
+      "importe_formateado": "53.000 €",
+      "iva_incluido": false,
+      "cpv": [
+        "72000000"
+      ],
+      "categoria": "Informática y tecnología",
+      "fecha_publicacion": "2026-12-27",
+      "fecha_limite": "2027-01-11",
+      "estado": "Abierta",
+      "url_oficial": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso772063/es_doc/index.html"
+    },
+    {
       "id": "1419/2026",
       "titulo": "Suministro sucesivo e instalación de material eléctrico para la reposición del alumbrado público municipal deteriorado por actos vandálicos y sustracciones, incluyendo la retirada de cableado inservible, conexión y puesta en funcionamiento y la obra civil de apertura y reposición de arquetas y de sus medidas de protección, según el PPTP y a demanda municipal.",
       "resumen": "",
@@ -1518,6 +2081,45 @@
       "fecha_limite": "2027-01-11",
       "estado": "Abierta",
       "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/01bb591c-5a96-4ff6-bf2f-50201b9d25b4/300982383"
+    },
+    {
+      "id": "2026/14159/3110",
+      "titulo": "Subministrament en règim de compra, d’armes i complements, per a la Policia Local de l’Ajuntament d’Esplugues de Llobregat. El contracte comprèn tant el material destinat a l’ús operatiu reglamentari, amb la finalitat de garantir la disponibilitat dels mitjans materials necessaris per al correcte exercici de les funcions legalment atribuïdes al cos policial.",
+      "resumen": "",
+      "organismo": "Ajuntament d'Esplugues de Llobregat",
+      "municipio": "",
+      "provincia": "Barcelona",
+      "importe": 49280.0,
+      "importe_formateado": "49.280 €",
+      "iva_incluido": false,
+      "cpv": [
+        "35320000",
+        "35340000"
+      ],
+      "categoria": "Suministros",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-11",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/9877eef4-416d-40d9-be8c-64f1216ded87/300981526"
+    },
+    {
+      "id": "USOA-26-046-S-SE",
+      "titulo": "Servicio de prevención ajeno de riesgos laborales en las especialidades preventivas de higiene industrial y asistencia técnica (LOTE 1) y de medicina del trabajo (LOTE 2)",
+      "resumen": "",
+      "organismo": "Taller Usoa Lantegia, S.A.U.-Director Gerente",
+      "municipio": "",
+      "provincia": "Bizkaia",
+      "importe": 47150.0,
+      "importe_formateado": "47.150 €",
+      "iva_incluido": false,
+      "cpv": [
+        "85147000"
+      ],
+      "categoria": "Servicios profesionales",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-11",
+      "estado": "Abierta",
+      "url_oficial": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso777001/es_doc/index.html"
     },
     {
       "id": "1656126A",
@@ -1578,6 +2180,31 @@
       "fecha_limite": "2027-01-11",
       "estado": "Abierta",
       "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/db8aaf65-e7a8-4afe-9468-5475488e4109/300981183"
+    },
+    {
+      "id": "1428-0401/2026",
+      "titulo": "L’objecte del contracte és el subministrament de maquinària professional i equips de jardineria, i d’equips de protecció individual (EPI) i equip auxiliar per a treballs de poda destinats a la Mancomunitat TEGAR del Garraf, per al manteniment de zones verdes, jardins, espais públics i arbrat, i per a la realització segura dels treballs de poda d’arbrat viari. El contracte comprèn el transport, el lliurament, el muntatge, els ajustos necessaris, la comprovació del funcionament, els accessoris imprescindibles, els manuals d’ús i manteniment, la documentació de conformitat i les garanties exigibles.",
+      "resumen": "",
+      "organismo": "Mancomunitat Tegar del Garraf",
+      "municipio": "",
+      "provincia": "Barcelona",
+      "importe": 44747.09,
+      "importe_formateado": "44.747,09 €",
+      "iva_incluido": false,
+      "cpv": [
+        "16160000",
+        "43812000",
+        "16311000",
+        "16000000",
+        "18143000",
+        "34514700",
+        "16310000"
+      ],
+      "categoria": "Suministros",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-11",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/0bef325c-3b07-4ea3-92fe-93f016257506/300958620"
     },
     {
       "id": "S_2026_021",
@@ -1657,6 +2284,25 @@
       "url_oficial": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1043255"
     },
     {
+      "id": "CONTR 2026 0000406992",
+      "titulo": "318/ise/2026/al serv rp y df ampliación espacios ies picasso el ejido",
+      "resumen": "",
+      "organismo": "Agencia Pública Andaluza de Educación",
+      "municipio": "",
+      "provincia": "Almería",
+      "importe": 37386.82,
+      "importe_formateado": "37.386,82 €",
+      "iva_incluido": false,
+      "cpv": [
+        "71000000"
+      ],
+      "categoria": "Servicios profesionales",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-11",
+      "estado": "Abierta",
+      "url_oficial": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1043172"
+    },
+    {
       "id": "B41632266-2026/000141-PeAS",
       "titulo": "Asistencia técnica para la redacción del Proyecto de modificación de la agrupación de vertidos de la cuenca de La Alunada de El Viso del Alcor.",
       "resumen": "",
@@ -1695,6 +2341,37 @@
       "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/35f3acec-9156-47f0-8b46-95a0c2043fe8/300969002"
     },
     {
+      "id": "1428-0406/2026",
+      "titulo": "L’objecte del contracte és el subministrament de productes de neteja, paper, bosses, guants, parament de taula i productes d’higiene, mitjançant procediment obert simplificat abreujat.",
+      "resumen": "",
+      "organismo": "Mancomunitat Tegar del Garraf",
+      "municipio": "",
+      "provincia": "Barcelona",
+      "importe": 33337.98,
+      "importe_formateado": "33.337,98 €",
+      "iva_incluido": false,
+      "cpv": [
+        "33711900",
+        "18424300",
+        "39830000",
+        "18937100",
+        "19640000",
+        "33760000",
+        "39831200",
+        "37823500",
+        "33761000",
+        "37823400",
+        "39221200",
+        "18424000",
+        "33700000"
+      ],
+      "categoria": "Suministros",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-11",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/419641c4-08bc-47f3-887d-58a1fe1713a6/300970455"
+    },
+    {
       "id": "1001_0005-CP01-2026-000201",
       "titulo": "Servicios de impresión y ensobrado delas propuestas de declaraciones sobre IRPF",
       "resumen": "",
@@ -1712,6 +2389,44 @@
       "fecha_limite": "2027-01-11",
       "estado": "Abierta",
       "url_oficial": "https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=2612241124149CA7B53A"
+    },
+    {
+      "id": "CONTR 2026 0000348332",
+      "titulo": "Limpieza cian málaga",
+      "resumen": "",
+      "organismo": "Agencia Digital de Andalucía",
+      "municipio": "",
+      "provincia": "Málaga",
+      "importe": 30919.82,
+      "importe_formateado": "30.919,82 €",
+      "iva_incluido": false,
+      "cpv": [
+        "90911200"
+      ],
+      "categoria": "Limpieza y mantenimiento",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-11",
+      "estado": "Abierta",
+      "url_oficial": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1040544"
+    },
+    {
+      "id": "4303260009-2026-0000663",
+      "titulo": "Acte licitatori per la Concessió administrativa d'ús privatiu del bar del Club Esportiu de Bot i del bar de la piscina municipal de Bot.",
+      "resumen": "",
+      "organismo": "Ajuntament de Bot",
+      "municipio": "",
+      "provincia": "Tarragona",
+      "importe": 28800.0,
+      "importe_formateado": "28.800 €",
+      "iva_incluido": false,
+      "cpv": [
+        "55410000"
+      ],
+      "categoria": "Hostelería y catering",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-11",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/d47813d9-8ccb-4e25-b3b8-ffe9645f32a1/300981529"
     },
     {
       "id": "57/2026/1408",
@@ -1733,6 +2448,25 @@
       "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/5bbe644d-679c-44ad-9ad7-c6b82f961956/300959722"
     },
     {
+      "id": "CONTR 2026 0000427510",
+      "titulo": "0001103/2026 servicio de estancia en hotel para el dispositivo sanitario del plan romero 2027, del centro de emergencias sanitarias 061 del servicio andaluz de salud",
+      "resumen": "",
+      "organismo": "Servicio Andaluz de Salud",
+      "municipio": "",
+      "provincia": "Huelva",
+      "importe": 25965.0,
+      "importe_formateado": "25.965 €",
+      "iva_incluido": false,
+      "cpv": [
+        "55110000"
+      ],
+      "categoria": "Hostelería y catering",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-11",
+      "estado": "Abierta",
+      "url_oficial": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1043214"
+    },
+    {
       "id": "2026_EPICSA_CSASS_00002",
       "titulo": "Contratación del mantenimiento y soporte de parte de la infraestructura de almacenamiento IBM de Diputación de Cádiz, albergada en el CPD ubicado en las instalaciones de EPICSA, así como en el CPD secundario.",
       "resumen": "",
@@ -1751,6 +2485,27 @@
       "fecha_limite": "2027-01-11",
       "estado": "Abierta",
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=isIe3YB8%2BjkS7pcxhTeWOg%3D%3D"
+    },
+    {
+      "id": "522026",
+      "titulo": "Contractació per lots de l’obra civil pel condicionament de la via pública i l’escomesa i legalització per a 3 estacions de Girocleta per a Transports Municipals del Gironès, SAU",
+      "resumen": "",
+      "organismo": "Transports Municipals del Gironès, SAU",
+      "municipio": "",
+      "provincia": "Girona",
+      "importe": 16908.51,
+      "importe_formateado": "16.908,51 €",
+      "iva_incluido": false,
+      "cpv": [
+        "45213300",
+        "45200000",
+        "45232200"
+      ],
+      "categoria": "Reformas y obras",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-11",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/bd3fd3f1-41d7-409e-a49d-46052d191826/300980449"
     },
     {
       "id": "X2026004011",
@@ -1833,6 +2588,27 @@
       "fecha_limite": "2027-01-11",
       "estado": "Abierta",
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=AutmuorSdtfi0Kd8%2Brcp6w%3D%3D"
+    },
+    {
+      "id": "PAS 09-2026",
+      "titulo": "Seguro de responsabilidad civil profesional, de explotación, patronal y por incumplimiento de la normativa de protección de datos del Consorcio Universitario del Centro Asociado de la UNED en Pamplona, incluida la defensa penal y reclamación de daños",
+      "resumen": "",
+      "organismo": "Dirección del Consorcio Universitario del Centro Asociado a la UNED en Pamplona",
+      "municipio": "Pamplona",
+      "provincia": "Navarra",
+      "importe": 6281.0,
+      "importe_formateado": "6.281 €",
+      "iva_incluido": false,
+      "cpv": [
+        "66516000",
+        "66516400",
+        "66513100"
+      ],
+      "categoria": "Servicios profesionales",
+      "fecha_publicacion": "2026-12-27",
+      "fecha_limite": "2027-01-11",
+      "estado": "Abierta",
+      "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=xuUQMiHD4w%2BHCIsjvJ3rhQ%3D%3D"
     },
     {
       "id": "05-26 PASS Sum Libretos Carnaval",
@@ -1994,6 +2770,25 @@
       "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/4458cf3d-628b-41a1-a173-872863d42681/300980494"
     },
     {
+      "id": "915418/26",
+      "titulo": "Obres consistents en la “3a fase dels treballs del Programa metropolità d’actuacions de gestió forestal (PMAF)”",
+      "resumen": "",
+      "organismo": "Àrea Metropolitana de Barcelona",
+      "municipio": "",
+      "provincia": "Barcelona",
+      "importe": 391887.85,
+      "importe_formateado": "391.887,85 €",
+      "iva_incluido": false,
+      "cpv": [
+        "45262640"
+      ],
+      "categoria": "Reformas y obras",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-12",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/f3b894b1-69f2-4499-8bb9-4f311d7e6b27/300981118"
+    },
+    {
       "id": "8236/2026",
       "titulo": "Ejecución de las obras comprendidas en el proyecto de ejecución \"Acondicionamiento y repavimentación del Camino Los Pulidos. Tramo entre Camino Los Barros y Calle Galileo Galilei\"",
       "resumen": "",
@@ -2072,6 +2867,26 @@
       "fecha_limite": "2027-01-12",
       "estado": "Abierta",
       "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/3ac96137-e5f2-4661-b4c5-04ff3d5443ec/300981265"
+    },
+    {
+      "id": "2424/26",
+      "titulo": "Aquisicion de Arboles, Palmeras y Plantas arbustivas para setos y parterres por lotes. Codigo Proyecto 2026/4/171/812",
+      "resumen": "",
+      "organismo": "Alcaldía del Ayuntamiento de Badajoz",
+      "municipio": "Badajoz",
+      "provincia": "Badajoz",
+      "importe": 168565.0,
+      "importe_formateado": "168.565 €",
+      "iva_incluido": false,
+      "cpv": [
+        "03452000",
+        "03451300"
+      ],
+      "categoria": "Suministros",
+      "fecha_publicacion": "2026-12-27",
+      "fecha_limite": "2027-01-12",
+      "estado": "Abierta",
+      "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=17cxlHrkcriHCIsjvJ3rhQ%3D%3D"
     },
     {
       "id": "21844/2026",
@@ -2367,6 +3182,25 @@
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2BZSuqNXcnIk%2Bk2oCbDosIw%3D%3D"
     },
     {
+      "id": "EJIE-2026-169",
+      "titulo": "Contratación de Seguro de vida y accidentes para EJIE",
+      "resumen": "",
+      "organismo": "EJIE, S.A. - Sociedad Informática del Gobierno Vasco-Director General, Presidente, Vicepresidente del Consejo de Administración o Consejo de Administraci",
+      "municipio": "",
+      "provincia": "Álava",
+      "importe": 50000.0,
+      "importe_formateado": "50.000 €",
+      "iva_incluido": false,
+      "cpv": [
+        "66511000"
+      ],
+      "categoria": "Servicios profesionales",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-12",
+      "estado": "Abierta",
+      "url_oficial": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso776948/es_doc/index.html"
+    },
+    {
       "id": "2026-0750",
       "titulo": "Contratación del suministro de cereales especiales para el desayuno, con destino a los establecimientos de Paradores de Turismo de España, S.M.E., S.A.",
       "resumen": "",
@@ -2403,6 +3237,25 @@
       "fecha_limite": "2027-01-12",
       "estado": "Abierta",
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=B0T4017aBsC9Hd5zqvq9cg%3D%3D"
+    },
+    {
+      "id": "FIBHGM PA 15/2026",
+      "titulo": "Este contrato tiene por objeto la contratación de un servicio de asesoramiento contable, mercantil y fiscal para la Fundación para la Investigación Biomédica del Hospital General Universitario Gregorio Marañón",
+      "resumen": "",
+      "organismo": "Fundación para la Investigación Biomédica del Hospital Gregorio Marañón",
+      "municipio": "",
+      "provincia": "Madrid",
+      "importe": 42000.0,
+      "importe_formateado": "42.000 €",
+      "iva_incluido": false,
+      "cpv": [
+        "79200000"
+      ],
+      "categoria": "Servicios profesionales",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-12",
+      "estado": "Abierta",
+      "url_oficial": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-asesoramiento-contable-fiscal-mercantil-fibhgm-pa-152026"
     },
     {
       "id": "915040/26",
@@ -2463,6 +3316,25 @@
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=xPdN8lmqAvNq1DdmE7eaXg%3D%3D"
     },
     {
+      "id": "EJIE-2026-168",
+      "titulo": "Contratación de seguros de riesgos materiales 2027",
+      "resumen": "",
+      "organismo": "EJIE, S.A. - Sociedad Informática del Gobierno Vasco-Director General, Presidente, Vicepresidente del Consejo de Administración o Consejo de Administraci",
+      "municipio": "",
+      "provincia": "Álava",
+      "importe": 25000.0,
+      "importe_formateado": "25.000 €",
+      "iva_incluido": false,
+      "cpv": [
+        "66515000"
+      ],
+      "categoria": "Servicios profesionales",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-12",
+      "estado": "Abierta",
+      "url_oficial": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso776930/es_doc/index.html"
+    },
+    {
       "id": "2026/ETSAE0275/00001248E",
       "titulo": "Revisión cuadros Eléctricos de baja y media tensión BAD TTE Ruiz (TA 2027)",
       "resumen": "",
@@ -2501,6 +3373,25 @@
       "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/6858b370-f383-4a34-8ae3-57e67c3b60c4/300973706"
     },
     {
+      "id": "1742/2026",
+      "titulo": "Adquisición de una furgoneta nueva destinada a los servicios municipales de emergencias del Ayuntamiento de La Font de la Figuera",
+      "resumen": "",
+      "organismo": "Alcaldía del Ayuntamiento de La Font de la Figuera",
+      "municipio": "La Font de la Figuera",
+      "provincia": "Valencia",
+      "importe": 20661.16,
+      "importe_formateado": "20.661,16 €",
+      "iva_incluido": false,
+      "cpv": [
+        "34136200"
+      ],
+      "categoria": "Suministros",
+      "fecha_publicacion": "2026-12-27",
+      "fecha_limite": "2027-01-12",
+      "estado": "Abierta",
+      "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=bvL1ZuD5EGDL1rX3q%2FMAPA%3D%3D"
+    },
+    {
       "id": "2026-0744",
       "titulo": "Contratación del suministro de quesos de cabra del Guadarrama 100 % raza autóctona, con destino a los Paradores de Alcalá de Henares (Madrid), Chinchón (Madrid), Ávila, Segovia y La Granja (Segovia)",
       "resumen": "",
@@ -2518,6 +3409,44 @@
       "fecha_limite": "2027-01-12",
       "estado": "Abierta",
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=qMg4A44yyhjzAq95uGTrDQ%3D%3D"
+    },
+    {
+      "id": "B3202026000150",
+      "titulo": "Servei de detecció satel·lital de construccions no declarades, no registrades o incorrectament registrades al Cadastre dins del terme municipal de Malgrat de Mar",
+      "resumen": "",
+      "organismo": "Ajuntament de Malgrat de Mar",
+      "municipio": "",
+      "provincia": "Barcelona",
+      "importe": 15000.0,
+      "importe_formateado": "15.000 €",
+      "iva_incluido": false,
+      "cpv": [
+        "71354100"
+      ],
+      "categoria": "Servicios profesionales",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-12",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/a7473661-f9de-4842-a27c-031348592e8b/300980142"
+    },
+    {
+      "id": "B3202026000105",
+      "titulo": "Servei de manteniment dels sistemes d’alimentació ininterrompuda de la corrent elèctrica dels equipaments municipals per l’anualitat 2027",
+      "resumen": "",
+      "organismo": "Ajuntament de Malgrat de Mar",
+      "municipio": "",
+      "provincia": "Barcelona",
+      "importe": 12000.0,
+      "importe_formateado": "12.000 €",
+      "iva_incluido": false,
+      "cpv": [
+        "50532000"
+      ],
+      "categoria": "Limpieza y mantenimiento",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-12",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/a578e469-b027-4572-9d13-b88e3ac76835/300980128"
     },
     {
       "id": "C-31/2026",
@@ -2576,6 +3505,44 @@
       "fecha_limite": "2027-01-12",
       "estado": "Abierta",
       "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/4a62e510-e575-4bd1-8a3c-f614f50d8420/300982256"
+    },
+    {
+      "id": "B3202026000104",
+      "titulo": "Servei de manteniment de de les centraletes de telefonia dels equipaments municipals per l’anualitat 2027",
+      "resumen": "",
+      "organismo": "Ajuntament de Malgrat de Mar",
+      "municipio": "",
+      "provincia": "Barcelona",
+      "importe": 6000.0,
+      "importe_formateado": "6.000 €",
+      "iva_incluido": false,
+      "cpv": [
+        "64214200"
+      ],
+      "categoria": "Informática y tecnología",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-12",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/c34a0ddf-e15a-4b8f-850e-d3017098e244/300980103"
+    },
+    {
+      "id": "EJIE-2026-166",
+      "titulo": "Asistencia legal en reporte y elaboración EINF EJIE 2026",
+      "resumen": "",
+      "organismo": "EJIE, S.A. - Sociedad Informática del Gobierno Vasco-Director General, Presidente, Vicepresidente del Consejo de Administración o Consejo de Administraci",
+      "municipio": "",
+      "provincia": "Álava",
+      "importe": 5900.0,
+      "importe_formateado": "5.900 €",
+      "iva_incluido": false,
+      "cpv": [
+        "79111000"
+      ],
+      "categoria": "Servicios profesionales",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-12",
+      "estado": "Abierta",
+      "url_oficial": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso776846/es_doc/index.html"
     },
     {
       "id": "12-26 PASS Serv Jornada Orientación Académica",
@@ -2658,6 +3625,44 @@
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=iRNbgXnyZ7zjHF5qKI4aaw%3D%3D"
     },
     {
+      "id": "EJIE-2026-167",
+      "titulo": "Contratación certificación conforme a Verificación Información no Financiera Ley 11/2018",
+      "resumen": "",
+      "organismo": "EJIE, S.A. - Sociedad Informática del Gobierno Vasco-Director General, Presidente, Vicepresidente del Consejo de Administración o Consejo de Administraci",
+      "municipio": "",
+      "provincia": "Álava",
+      "importe": 4000.0,
+      "importe_formateado": "4.000 €",
+      "iva_incluido": false,
+      "cpv": [
+        "79132000"
+      ],
+      "categoria": "Servicios profesionales",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-12",
+      "estado": "Abierta",
+      "url_oficial": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso776929/es_doc/index.html"
+    },
+    {
+      "id": "CONTR 2026 0000387115",
+      "titulo": "Mantenimiento equipos y sistemas contraincendios sedes DT Avda. Alemania",
+      "resumen": "",
+      "organismo": "Delegación Territorial de Justicia, Administración Local y Función Pública en Huelva",
+      "municipio": "",
+      "provincia": "Huelva",
+      "importe": 2665.62,
+      "importe_formateado": "2.665,62 €",
+      "iva_incluido": false,
+      "cpv": [
+        "50413200"
+      ],
+      "categoria": "Limpieza y mantenimiento",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-12",
+      "estado": "Abierta",
+      "url_oficial": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1043245"
+    },
+    {
       "id": "2026/42-2",
       "titulo": "Contrato centralizado de servicios de agencia de viajes",
       "resumen": "",
@@ -2694,6 +3699,25 @@
       "fecha_limite": "2027-01-13",
       "estado": "Abierta",
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Kvv67bp%2F7BfXOjazN1Dw9Q%3D%3D"
+    },
+    {
+      "id": "IT-2027-129",
+      "titulo": "Execució de les obres de rehabilitació energètica integral de dos edificis policials adscrits a la Direcció General de la Policia: la Comissaria de Mossos d'Esquadra de Sant Sadurní d'Anoia i la Comissaria de Mossos d'Esquadra de Castelldefels.",
+      "resumen": "",
+      "organismo": "Departament d'Interior i Seguretat Pública",
+      "municipio": "",
+      "provincia": "Cataluña",
+      "importe": 1806061.63,
+      "importe_formateado": "1.806.061,63 €",
+      "iva_incluido": false,
+      "cpv": [
+        "45453100"
+      ],
+      "categoria": "Reformas y obras",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-13",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/608019ad-0496-4590-94fb-654ab49875d7/300979081"
     },
     {
       "id": "914869/26",
@@ -2774,6 +3798,25 @@
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=LoGgAZKWJPHyoM4us5k4vw%3D%3D"
     },
     {
+      "id": "SCS-2027-107",
+      "titulo": "Subministrament de sistemes automatitzats de dispensació de medicaments per a l'UCI de l'Hospital Universitari Doctor Josep Trueta",
+      "resumen": "",
+      "organismo": "Servei Català de la Salut (CatSalut)",
+      "municipio": "",
+      "provincia": "Girona",
+      "importe": 130000.0,
+      "importe_formateado": "130.000 €",
+      "iva_incluido": false,
+      "cpv": [
+        "42933100"
+      ],
+      "categoria": "Suministros",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-13",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/ec17f0a6-9841-4241-b828-b58234b1af10/300980879"
+    },
+    {
       "id": "6012600315",
       "titulo": "Suministro de repuestos del reductor para el mantenimiento de los trenes del material móvil de Metro de Madrid",
       "resumen": "",
@@ -2852,6 +3895,25 @@
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=wj3VIkeaWrtq1DdmE7eaXg%3D%3D"
     },
     {
+      "id": "914065/26",
+      "titulo": "Servei consistent en l’assistència tècnica per la redacció de projectes i direcció d’obres del projecte de la reurbanització i millora de la mobilitat de l’Av. del Mar entre Av. d’Europa i el carrer dels Tellinairies de Gavà Mar.",
+      "resumen": "",
+      "organismo": "Àrea Metropolitana de Barcelona",
+      "municipio": "",
+      "provincia": "Barcelona",
+      "importe": 28371.5,
+      "importe_formateado": "28.371,50 €",
+      "iva_incluido": false,
+      "cpv": [
+        "71240000"
+      ],
+      "categoria": "Servicios profesionales",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-13",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/6e1dcf1e-e9df-4b9b-af22-08c758552ccc/300979247"
+    },
+    {
       "id": "26-144",
       "titulo": "Servei d’anàlisi i contrast amb el cens d’animals, de les mostres trobades a l’espai públic de cornellà de llobregat, per a la identificació dels titulars.",
       "resumen": "",
@@ -2910,6 +3972,45 @@
       "url_oficial": "https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=261221101952941AE24D"
     },
     {
+      "id": "Septiembre-2026",
+      "titulo": "Enajenación de bienes inmuebles titularidad de la Agencia de Vivienda y Rehabilitación de Andalucía mediante los procedimientos de Subasta y Concurso público de ofertas de compra de suelo residencial para construir viviendas protegidas correspondientes al mes de septiembre de 2026",
+      "resumen": "",
+      "organismo": "Agencia de Vivienda y Rehabilitación de Andalucía (AVRA)",
+      "municipio": "",
+      "provincia": "Andalucía",
+      "importe": 20728904.81,
+      "importe_formateado": "20.728.904,81 €",
+      "iva_incluido": false,
+      "cpv": [
+        "70110000"
+      ],
+      "categoria": "Reformas y obras",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-14",
+      "estado": "Abierta",
+      "url_oficial": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1014459"
+    },
+    {
+      "id": "02/2026",
+      "titulo": "El Servei de Prevenció Aliè de Riscos Laborals (especialitats de seguretat en el treball, higiene industrial, ergonomia i psicosociologia aplicada) i Vigilància de la Salut per al personal de l’empresa GRAMEIMPULS, SA.",
+      "resumen": "",
+      "organismo": "GRAMEIMPULS, SA",
+      "municipio": "",
+      "provincia": "Barcelona",
+      "importe": 189880.0,
+      "importe_formateado": "189.880 €",
+      "iva_incluido": false,
+      "cpv": [
+        "85147000",
+        "71317200"
+      ],
+      "categoria": "Servicios profesionales",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-14",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/4f6c44bc-944c-4119-b642-bb7fb491be48/300981171"
+    },
+    {
       "id": "2679/2026",
       "titulo": "Contrato de obras de asfaltado de la Avenida Doctor Rodríguez de la Fuente en Briviesca (Burgos)",
       "resumen": "",
@@ -2966,6 +4067,26 @@
       "fecha_limite": "2027-01-14",
       "estado": "Abierta",
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=jIhOGYjIrMgQyBAnWzHfCg%3D%3D"
+    },
+    {
+      "id": "01/2026",
+      "titulo": "És objecte del present contracte el servei de consultoria per a l’assistència, formació, auditoria interna i assistència a l’auditoria externa del sistema de gestió integrat, així com el servei d’auditoria externa, en base als requisits establerts en les normes internacionals UNE-EN ISO 9001:2026, 14001:2026, 45001 i SGE21, en totes les àrees i serveis certificats de GRAMEIMPULS, SA, així com altres àmbits que durant la vigència del contracte es puguin incorporar en el sistema de gestió.",
+      "resumen": "",
+      "organismo": "GRAMEIMPULS, SA",
+      "municipio": "",
+      "provincia": "Barcelona",
+      "importe": 101649.08,
+      "importe_formateado": "101.649,08 €",
+      "iva_incluido": false,
+      "cpv": [
+        "79212000",
+        "79212200"
+      ],
+      "categoria": "Servicios profesionales",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-14",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/74aa7c3d-26ad-4dfa-b2cb-c88103523975/300981166"
     },
     {
       "id": "2026/AS/ASC/0730",
@@ -3045,6 +4166,28 @@
       "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/d31c7aa3-6396-4f55-beeb-22bcaa927602/300981358"
     },
     {
+      "id": "001_26005691",
+      "titulo": "Subministrament de materials necessaris per a la realització dels projectes integrals amb contractació desenvolupats al Districte de Nou Barris l¿any 2027, amb mesures de contractació pública sostenible",
+      "resumen": "",
+      "organismo": "Ajuntament de Barcelona",
+      "municipio": "",
+      "provincia": "Barcelona",
+      "importe": 40800.0,
+      "importe_formateado": "40.800 €",
+      "iva_incluido": false,
+      "cpv": [
+        "18800000",
+        "18100000",
+        "44115210",
+        "39830000"
+      ],
+      "categoria": "Suministros",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-14",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/b429c047-da72-41e6-94ff-a1551964efc2/300979538"
+    },
+    {
       "id": "558/2026",
       "titulo": "Subministrament de gasoil tipus “A”, “B” i “C” per a la flota de vehicles i diversos centres del Consell Comarcal del Solsonès",
       "resumen": "",
@@ -3065,6 +4208,51 @@
       "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/e4091f02-63ef-4b9a-8359-c1c4733d4a1c/300981981"
     },
     {
+      "id": "03/2026",
+      "titulo": "És objecte del present contracte del servei d’assessorament i consultoria temàtica del programa Consolida’t de suport a la consolidació, l’enfortiment i la reinvenció del treball autònom a Catalunya, per a l’any 2027 (convocatòria 2026).",
+      "resumen": "",
+      "organismo": "GRAMEIMPULS, SA",
+      "municipio": "",
+      "provincia": "Barcelona",
+      "importe": 33781.5,
+      "importe_formateado": "33.781,50 €",
+      "iva_incluido": false,
+      "cpv": [
+        "79400000",
+        "79200000",
+        "72000000",
+        "79411000",
+        "79996000",
+        "79340000",
+        "98200000",
+        "79140000"
+      ],
+      "categoria": "Servicios profesionales",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-14",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/9605208e-3d1f-4c80-804e-69e5118de88e/300981159"
+    },
+    {
+      "id": "8004330008-2026-0015234",
+      "titulo": "L'objecte del contracte és el manteniment de les instal·lacions semafòriques existents a la xarxa de carreteres de la Diputació de Tarragona i les instal·lacions d’enllumenat públic executades per la Diputació de Tarragona i que no han estat cedides als ajuntaments",
+      "resumen": "",
+      "organismo": "Diputació de Tarragona",
+      "municipio": "",
+      "provincia": "Tarragona",
+      "importe": 25000.0,
+      "importe_formateado": "25.000 €",
+      "iva_incluido": false,
+      "cpv": [
+        "50232000"
+      ],
+      "categoria": "Limpieza y mantenimiento",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-14",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/c133746b-8c2b-4e40-90aa-ab273e3d5545/300974261"
+    },
+    {
       "id": "111/26 RTPA",
       "titulo": "Suministro de sistemas de impresión y consumibles para Radiotelevisión del Principado de Asturias S.A. Unipersonal (RTPA)",
       "resumen": "",
@@ -3082,6 +4270,25 @@
       "fecha_limite": "2027-01-14",
       "estado": "Abierta",
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=J8kXH4Vahg9SYrkJkLlFdw%3D%3D"
+    },
+    {
+      "id": "2026K1130013",
+      "titulo": "Obras exploratorias y de consolidación previa del baluarte de San Nicolás de la murallarenacentista",
+      "resumen": "",
+      "organismo": "Ayuntamiento de Hondarribia-Junta Local Gobierno",
+      "municipio": "",
+      "provincia": "Gipuzkoa",
+      "importe": 1934500.87,
+      "importe_formateado": "1.934.500,87 €",
+      "iva_incluido": false,
+      "cpv": [
+        "45112450"
+      ],
+      "categoria": "Reformas y obras",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-15",
+      "estado": "Abierta",
+      "url_oficial": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso770071/es_doc/index.html"
     },
     {
       "id": "PA 2026/107",
@@ -3161,6 +4368,26 @@
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=FAopgyZ%2F4jWGCFcHcNGIlQ%3D%3D"
     },
     {
+      "id": "CONTR 2026 0000130506",
+      "titulo": "Obras de adecuación funcional edificio 112 granada",
+      "resumen": "",
+      "organismo": "Agencia de Emergencias de Andalucía",
+      "municipio": "",
+      "provincia": "Granada",
+      "importe": 309671.02,
+      "importe_formateado": "309.671,02 €",
+      "iva_incluido": false,
+      "cpv": [
+        "45400000",
+        "45220000"
+      ],
+      "categoria": "Reformas y obras",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-15",
+      "estado": "Abierta",
+      "url_oficial": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1043205"
+    },
+    {
       "id": "321/2026",
       "titulo": "Plan cerámico Regeneración Urbana-CRU IX. Obras \"La Bassa de Dalt\"",
       "resumen": "",
@@ -3198,6 +4425,44 @@
       "fecha_limite": "2027-01-15",
       "estado": "Abierta",
       "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/4efa9b52-0495-4192-94fd-2e51ec664ecb/300981725"
+    },
+    {
+      "id": "2026/48865M",
+      "titulo": "Contracte de serveis sanitaris pels actes i esdeveniments organitzats per l'Ajuntament",
+      "resumen": "",
+      "organismo": "Ajuntament de Badalona",
+      "municipio": "",
+      "provincia": "Barcelona",
+      "importe": 116723.92,
+      "importe_formateado": "116.723,92 €",
+      "iva_incluido": false,
+      "cpv": [
+        "85143000"
+      ],
+      "categoria": "Servicios profesionales",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-15",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/d76bfaa0-8cbd-41ce-b7e6-65bed2b7579d/300980760"
+    },
+    {
+      "id": "CONTR/2026/0000000710",
+      "titulo": "Serveis de per a la realització de les inspeccions reglamentaries dels equips a pressió embarcats a les unitats de tren de les series: 112, 213, Automotors de Montserrat, CS299, DTC1, DTC2, DM6, DM9, L09, P22 i P24 de Ferrocarrils de la Generalitat de Catalunya (Ref.POS174/26)",
+      "resumen": "",
+      "organismo": "Ferrocarrils de la Generalitat de Catalunya",
+      "municipio": "",
+      "provincia": "Barcelona",
+      "importe": 112720.0,
+      "importe_formateado": "112.720 €",
+      "iva_incluido": false,
+      "cpv": [
+        "71630000"
+      ],
+      "categoria": "Servicios profesionales",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-15",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/09342e03-1e43-4310-a786-91467dec8b6d/300981463"
     },
     {
       "id": "10264/2026",
@@ -3264,6 +4529,25 @@
       "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/930daa5b-54d9-4f7b-b39f-561696be16ca/300982357"
     },
     {
+      "id": "CONTR 2026 0000357455",
+      "titulo": "Servicio de limpieza presa de la viñuela dt agricultura málaga",
+      "resumen": "",
+      "organismo": "Delegación Territorial de Agricultura, Pesca, Agua y Desarrollo Rural en Málaga",
+      "municipio": "",
+      "provincia": "Málaga",
+      "importe": 73790.14,
+      "importe_formateado": "73.790,14 €",
+      "iva_incluido": false,
+      "cpv": [
+        "90910000"
+      ],
+      "categoria": "Limpieza y mantenimiento",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-15",
+      "estado": "Abierta",
+      "url_oficial": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1043130"
+    },
+    {
       "id": "905891/26",
       "titulo": "Serveis consistent en la redacció de projectes executius de substitució de sistemes tèrmics en equipaments per bombes de calor (2 lots)",
       "resumen": "",
@@ -3281,6 +4565,25 @@
       "fecha_limite": "2027-01-15",
       "estado": "Abierta",
       "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/b3d7c2c6-84b5-41ef-bbb8-09dc9dcd53dc/300980892"
+    },
+    {
+      "id": "CONTR 2026 0000427592",
+      "titulo": "0001134/2026 servicio de apoyo logístico y mantenimiento de la infraestructura del dispositivo sanitario del plan romero 2027",
+      "resumen": "",
+      "organismo": "Servicio Andaluz de Salud",
+      "municipio": "",
+      "provincia": "Huelva",
+      "importe": 64382.51,
+      "importe_formateado": "64.382,51 €",
+      "iva_incluido": false,
+      "cpv": [
+        "50700000"
+      ],
+      "categoria": "Limpieza y mantenimiento",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-15",
+      "estado": "Abierta",
+      "url_oficial": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1043229"
     },
     {
       "id": "20261223",
@@ -3324,6 +4627,66 @@
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=wVbhBHtzcz%2BP66GS%2BONYvQ%3D%3D"
     },
     {
+      "id": "212601E",
+      "titulo": "Contracte del servei d'assistència tècnica del teatre municipal deManlleu",
+      "resumen": "",
+      "organismo": "Ajuntament de Manlleu - Junta Govern Local",
+      "municipio": "",
+      "provincia": "Cataluña",
+      "importe": 44081.36,
+      "importe_formateado": "44.081,36 €",
+      "iva_incluido": false,
+      "cpv": [
+        "71356300"
+      ],
+      "categoria": "Servicios profesionales",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-15",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/084eb4dc-9ab9-4694-9b8d-f92c1e91a7a6/300981058"
+    },
+    {
+      "id": "2026/5394",
+      "titulo": "Subministrament, transport, muntatge, instal·lació i posada en funcionament de dues (2) torres de vigilància, salvament i socorrisme destinades a les platges del terme municipal de l'Escala, construïdes principalment amb polièster reforçat amb fibra de vidre, d'acord amb les característiques tècniques i de seguretat establertes al Plec de Prescripcions Tècniques. El contracte inclou les comprovacions funcionals i la formació pràctica inicial al personal municipal.",
+      "resumen": "",
+      "organismo": "Ajuntament de l'Escala",
+      "municipio": "",
+      "provincia": "Girona",
+      "importe": 42500.0,
+      "importe_formateado": "42.500 €",
+      "iva_incluido": false,
+      "cpv": [
+        "35112000",
+        "39295100",
+        "34928400",
+        "44211100"
+      ],
+      "categoria": "Suministros",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-15",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/6c88cca3-a4b6-418a-baec-1ce3244b8326/300980815"
+    },
+    {
+      "id": "795/2026",
+      "titulo": "El contracte consisteix en la instal·lació d’aerotèrmica a la planta baixa de l’edifici de l’Ajuntament de Maials. S'informa als licitadors que el projecte inclou també una instal·lació d'enllumenat, QUE NO FORMA PART DEL PRESENT CONTRACTE, per haver-se realitzat en el marc d'un altre procediment. Només s'adjudicarà l'aerotèrmica.",
+      "resumen": "",
+      "organismo": "Ajuntament de Maials",
+      "municipio": "",
+      "provincia": "Lleida",
+      "importe": 38153.77,
+      "importe_formateado": "38.153,77 €",
+      "iva_incluido": false,
+      "cpv": [
+        "45300000"
+      ],
+      "categoria": "Reformas y obras",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-15",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/ee523550-6c51-4a7b-b284-437b9775e0d5/300981471"
+    },
+    {
       "id": "202600088",
       "titulo": "Servicios de control radiológico de materiales a la entrada de instalaciones de gestión de residuos de Cantabria",
       "resumen": "",
@@ -3362,6 +4725,45 @@
       "url_oficial": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso771849/es_doc/index.html"
     },
     {
+      "id": "4654/2026",
+      "titulo": "Servei de manteniment preventiu, conductiu i correctiu de les instal·lacions de solar fotovoltaicadels edificis municipals. El servei de manteniment inclou tant el preventiu com la neteja dels mòduls fotovoltaics amb la legislació vigent aplicable a aquest tipus d'instal·lació. Les instal·lacions són les detallades a l’Annex 1 de la memòria justificativa del contracte.",
+      "resumen": "",
+      "organismo": "Ajuntament de Sant Cugat del Vallès",
+      "municipio": "",
+      "provincia": "Barcelona",
+      "importe": 34110.0,
+      "importe_formateado": "34.110 €",
+      "iva_incluido": false,
+      "cpv": [
+        "50000000"
+      ],
+      "categoria": "Limpieza y mantenimiento",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-15",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/1ba1d595-a5a0-4e4b-a9a1-acf8ae6def6e/300981324"
+    },
+    {
+      "id": "2026/176",
+      "titulo": "Subministrament i muntatge de mobiliari per a la Facultat d’Educació de la Universitat de Barcelona (veure el detall al plec de prescripcions tècniques des d’ara PPT). L’objecte comprèn el següent mobiliari: -225 cadires de formació per adults amb pala gran abatibles. També forma part de l’objecte el transport fins al lloc de la instal·lació i el muntatge del mobiliari de la present licitació i eliminació dels embalatges. El termini de garantia dels béns subministrats és de 3 anys, a comptar a partir de la data d’instal·lació de l’equip i la signatura de l’acta de recepció. S’inclou un servei postvenda de 5 anys, a comptar un cop finalitzat el termini de garantia. En la seva oferta el licitador detallarà les condicions de manteniment i gestió de garantia, indicant el procediment a seguir per la Universitat en cas de produir-se un sinistre i especificant els mitjans de comunicació a utilitzar.",
+      "resumen": "",
+      "organismo": "Universitat de Barcelona",
+      "municipio": "",
+      "provincia": "Barcelona",
+      "importe": 25200.0,
+      "importe_formateado": "25.200 €",
+      "iva_incluido": false,
+      "cpv": [
+        "39112000",
+        "50850000"
+      ],
+      "categoria": "Suministros",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-15",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/fe2674e0-1a85-4305-b2dd-77a79f3ea98a/300980748"
+    },
+    {
       "id": "TEC0007344",
       "titulo": "Suministro de gas butano en el Centro Educativo Residencial de Menores \"Fuerte de la Purísima Concepción\" en Melilla",
       "resumen": "",
@@ -3379,6 +4781,129 @@
       "fecha_limite": "2027-01-15",
       "estado": "Abierta",
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=KX%2F%2FkHcHwxs%2B1TMyIiZmzw%3D%3D"
+    },
+    {
+      "id": "8350_AB.12.2026",
+      "titulo": "Contrato de servicios de limpieza UAT Pamplona",
+      "resumen": "",
+      "organismo": "FUNDACIÓN GIZAIN",
+      "municipio": "",
+      "provincia": "Navarra",
+      "importe": 4180.3,
+      "importe_formateado": "4.180,30 €",
+      "iva_incluido": false,
+      "cpv": [
+        "90911200",
+        "90919000",
+        "90919200",
+        "90910000"
+      ],
+      "categoria": "Limpieza y mantenimiento",
+      "fecha_publicacion": "2026-12-28",
+      "fecha_limite": "2027-01-15",
+      "estado": "Abierta",
+      "url_oficial": "https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=26122409015099C2C702"
+    },
+    {
+      "id": "2026_25 CON X2026002573",
+      "titulo": "Els projectes contemplen les accions necessàries per adequar els equipaments, i adaptar-los a la normativa vigent que els hi és d’aplicació pel que fa a la prevenció d’incendis en la sala polivalent, i pel que fa al reglament electrotècnic de baixa tensió per a la totalitat del recinte de la Rogelio Rojo.",
+      "resumen": "",
+      "organismo": "Ajuntament de Masquefa",
+      "municipio": "",
+      "provincia": "Barcelona",
+      "importe": 180723.71,
+      "importe_formateado": "180.723,71 €",
+      "iva_incluido": false,
+      "cpv": [
+        "50532000",
+        "45310000",
+        "45343200",
+        "45259000",
+        "50700000",
+        "45343100",
+        "45312100"
+      ],
+      "categoria": "Limpieza y mantenimiento",
+      "fecha_publicacion": "2026-12-27",
+      "fecha_limite": "2027-01-16",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/4ba3e5aa-6a0a-407a-9743-229e568fd459/300981305"
+    },
+    {
+      "id": "4-2026 Segurako kirol kudeaketa",
+      "titulo": "Gestión integral de los servicios del polideportivo, gimnasio y piscina municipal de Segura, incluyendo los servicios de mantenimiento, limpieza y recepción.",
+      "resumen": "",
+      "organismo": "Ayuntamiento de Segura-Pleno",
+      "municipio": "",
+      "provincia": "Gipuzkoa",
+      "importe": 78512.4,
+      "importe_formateado": "78.512,40 €",
+      "iva_incluido": false,
+      "cpv": [
+        "92600000"
+      ],
+      "categoria": "Servicios profesionales",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-17",
+      "estado": "Abierta",
+      "url_oficial": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso772062/es_doc/index.html"
+    },
+    {
+      "id": "CONTR 2026 0000220254",
+      "titulo": "0000541/2026 contratación del servicio de mantenimiento de las instalaciones de los edificios del hospital universitario virgen de la victoria, pertenecientes al servicio andaluz de salud mediante procedimiento abierto",
+      "resumen": "",
+      "organismo": "Servicio Andaluz de Salud",
+      "municipio": "",
+      "provincia": "Málaga",
+      "importe": 4108690.32,
+      "importe_formateado": "4.108.690,32 €",
+      "iva_incluido": false,
+      "cpv": [
+        "50700000"
+      ],
+      "categoria": "Limpieza y mantenimiento",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-18",
+      "estado": "Abierta",
+      "url_oficial": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1040244"
+    },
+    {
+      "id": "58/26",
+      "titulo": "Servicio de Centro de acogida y urgencias Ibaia.",
+      "resumen": "",
+      "organismo": "Instituto Foral de Bienestar Social-Consejo de Administración",
+      "municipio": "",
+      "provincia": "Álava",
+      "importe": 3037167.46,
+      "importe_formateado": "3.037.167,46 €",
+      "iva_incluido": false,
+      "cpv": [
+        "85311300"
+      ],
+      "categoria": "Servicios profesionales",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-18",
+      "estado": "Abierta",
+      "url_oficial": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso771971/es_doc/index.html"
+    },
+    {
+      "id": "PcPG/2026/829878",
+      "titulo": "AXI-2027-0016: Contrato de obra: Fomento de la movilidad sostenible. Itinerario peatonal y ciclista en la AC-550. Porto do Son (AC/25/085.06-Y/047/2026)",
+      "resumen": "",
+      "organismo": "Axencia Galega de Infraestructuras",
+      "municipio": "",
+      "provincia": "A Coruña",
+      "importe": 2654466.83,
+      "importe_formateado": "2.654.466,83 €",
+      "iva_incluido": false,
+      "cpv": [
+        "45233000"
+      ],
+      "categoria": "Reformas y obras",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-18",
+      "estado": "Abierta",
+      "url_oficial": "https://www.contratosdegalicia.gal/licitacion?N=829878"
     },
     {
       "id": "10000733/2026",
@@ -3418,6 +4943,46 @@
       "fecha_limite": "2027-01-18",
       "estado": "Abierta",
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=p%2BD43FvkrtaLAncw3qdZkA%3D%3D"
+    },
+    {
+      "id": "168/2025",
+      "titulo": "Existeix part de l'obra del pavelló executada i en aquesta fase es contempla bàsicament l'execució de la pista de joc, accessos al públic i vestuaris",
+      "resumen": "",
+      "organismo": "Ajuntament d'Albatàrrec",
+      "municipio": "",
+      "provincia": "Lleida",
+      "importe": 818948.1,
+      "importe_formateado": "818.948,10 €",
+      "iva_incluido": false,
+      "cpv": [
+        "45000000",
+        "45430000"
+      ],
+      "categoria": "Reformas y obras",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-18",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/830bc98c-de26-49c1-9ccb-75cca1b1692e/300979217"
+    },
+    {
+      "id": "CONTR 2026 0000344502",
+      "titulo": "Apoyo poctep quantum iber ia",
+      "resumen": "",
+      "organismo": "Agencia Digital de Andalucía",
+      "municipio": "",
+      "provincia": "Andalucía",
+      "importe": 604892.2,
+      "importe_formateado": "604.892,20 €",
+      "iva_incluido": false,
+      "cpv": [
+        "72000000",
+        "72311300"
+      ],
+      "categoria": "Informática y tecnología",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-18",
+      "estado": "Abierta",
+      "url_oficial": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1039973"
     },
     {
       "id": "2026/2030 Enajenación Hotel de Jorox",
@@ -3481,6 +5046,47 @@
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=1rlT1w4kS3tWhbmkna2nXQ%3D%3D"
     },
     {
+      "id": "2026/99",
+      "titulo": "L’objecte del contracte és l’execució de les obres del Projecte bàsic i d’execució per a la integració de l’espai del Camp Municipal d’Esports de Riba-roja d’Ebre, fase II, al carrer Casetes, 21. Comprèn les unitats pendents, els acabats dels edificis de serveis i magatzems, paviments, instal·lacions, connexions, jardineria i equipaments i les adaptacions definides en el projecte de setembre de 2026, partint de l’obra realment executada. No inclou la nova execució ni l’abonament duplicat d’unitats o materials ja incorporats o satisfets en el contracte anterior.",
+      "resumen": "",
+      "organismo": "Ajuntament de Riba-roja d'Ebre",
+      "municipio": "",
+      "provincia": "Tarragona",
+      "importe": 318049.14,
+      "importe_formateado": "318.049,14 €",
+      "iva_incluido": false,
+      "cpv": [
+        "45233140",
+        "45000000",
+        "45212200",
+        "45400000"
+      ],
+      "categoria": "Reformas y obras",
+      "fecha_publicacion": "2026-12-27",
+      "fecha_limite": "2027-01-18",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/855b62a6-d80f-49ec-b878-63ac841efdbc/300982610"
+    },
+    {
+      "id": "760.26 G626",
+      "titulo": "Treballs compresos en el projecte de pintura de les escoles Pau Delclòs, Pax, Riu Clar i Sant Pere i Sant Pau",
+      "resumen": "",
+      "organismo": "Ajuntament de Tarragona",
+      "municipio": "",
+      "provincia": "Tarragona",
+      "importe": 295143.05,
+      "importe_formateado": "295.143,05 €",
+      "iva_incluido": false,
+      "cpv": [
+        "45442110"
+      ],
+      "categoria": "Reformas y obras",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-18",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/554bf1fe-1c0a-4dd2-93cc-c70373e607cc/300980720"
+    },
+    {
       "id": "202607PAO012",
       "titulo": "Suministro de vacunas frente a la encefalitis japonesa para determinados centros integrados en la red de Centros de Vacunación Internacional",
       "resumen": "",
@@ -3498,6 +5104,26 @@
       "fecha_limite": "2027-01-18",
       "estado": "Abierta",
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=MuS1W83Gmy7yoM4us5k4vw%3D%3D"
+    },
+    {
+      "id": "PRO 2026 16",
+      "titulo": "Contratación mixta del suministro, obra y servicios parta la implantación del sistema de videovigilancia al municipio de Sant Just Desvern.",
+      "resumen": "",
+      "organismo": "Ajuntament de Sant Just Desvern",
+      "municipio": "",
+      "provincia": "Barcelona",
+      "importe": 220975.71,
+      "importe_formateado": "220.975,71 €",
+      "iva_incluido": false,
+      "cpv": [
+        "35120000",
+        "32333200"
+      ],
+      "categoria": "Suministros",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-18",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/es/detall-publicacio/281d4451-00ce-4772-87ea-291da87fd9b5/300981302"
     },
     {
       "id": "Servicio L 21 _ 2026",
@@ -3679,6 +5305,44 @@
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3AdV%2BmRGdnuExvMJXBMHHQ%3D%3D"
     },
     {
+      "id": "30_26",
+      "titulo": "Suministro de 100 exoesqueletos pasivos de asistencia ergonómica para desbroce con desbrozadora y derribo de árboles con motosierra en monte, así como para tronzado con motosierra en parque de madera.",
+      "resumen": "",
+      "organismo": "HAZI Desarrollo Rural Litoral y Alimentario-Director/a de HAZI",
+      "municipio": "",
+      "provincia": "Álava",
+      "importe": 93000.0,
+      "importe_formateado": "93.000 €",
+      "iva_incluido": false,
+      "cpv": [
+        "18100000"
+      ],
+      "categoria": "Suministros",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-18",
+      "estado": "Abierta",
+      "url_oficial": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso776969/es_doc/index.html"
+    },
+    {
+      "id": "X2025000084",
+      "titulo": "Obres de Pavimentació d'un tram del camí de Milany i d'un tram del Camí de Sant Bartomeu de Covildases",
+      "resumen": "",
+      "organismo": "Ajuntament de Vidrà",
+      "municipio": "",
+      "provincia": "Cataluña",
+      "importe": 91044.25,
+      "importe_formateado": "91.044,25 €",
+      "iva_incluido": false,
+      "cpv": [
+        "45233160"
+      ],
+      "categoria": "Reformas y obras",
+      "fecha_publicacion": "2026-12-27",
+      "fecha_limite": "2027-01-18",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/265480c2-77ab-47a0-97fb-1dffde911921/300949189"
+    },
+    {
       "id": "2026/039827",
       "titulo": "Suministro de vestuario laboral para Centros Residenciales",
       "resumen": "",
@@ -3755,6 +5419,26 @@
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=YTxjK%2BOYptk2wEhQbcAqug%3D%3D"
     },
     {
+      "id": "4303040003-2026-0000871",
+      "titulo": "L’objecte del contracte és el subministrament, instal·lació, manteniment, i certificació de 6 Equips de Reconeixement de Matrícules, un dels quals (punt 6) incorpora un tercer sensor addicional orientat a l'accés del carrer Major, per al control simultani d’ambdós sentits de circulació, situats als accessos del terme municipal de Bonastre. Es tracta de disposar d’un sistema lector de plaques de matrícules OCR (Reconeixement òptic de caràcters) / ANPR (Automatic Number Plate Recognition) de vehicles als accessos dels nuclis urbans, controlat des del servidor de la Policia de la Generalitat de Catalunya - Mossos d’Esquadra.",
+      "resumen": "",
+      "organismo": "Ajuntament de Bonastre",
+      "municipio": "",
+      "provincia": "Tarragona",
+      "importe": 58509.91,
+      "importe_formateado": "58.509,91 €",
+      "iva_incluido": false,
+      "cpv": [
+        "34970000",
+        "35125000"
+      ],
+      "categoria": "Suministros",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-18",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/f27d0c1d-b2b9-4734-a56f-985482a26dd0/300979799"
+    },
+    {
       "id": "C-2026-11",
       "titulo": "L’objecte del contracte són els serveis de vigilància de l’edifici corporatiu d’Aigües del Prat, SA situat a la Plaça de l’Aigua, 1 del Prat de Llobregat així com el seus bens mobles i patrimoni. El servei de vigilància es farà sense armes i es complirà amb la presencia permanent i sense interrupció d’un vigilant durant l’horari, calendari i funcions que es determina en el Plec de Prescripcions Tècniques.",
       "resumen": "",
@@ -3814,6 +5498,25 @@
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=vK5ZKzMQF3swYTJJ03sHog%3D%3D"
     },
     {
+      "id": "008_26000193",
+      "titulo": "Dur a terme les adaptacions gràfiques necessàries en base a una creativitat establerta per l'Ajuntament de Barcelona o l'IMMB, respectant íntegrament la identitat visual i gràfica definida per l'Ajuntament de Barcelona",
+      "resumen": "",
+      "organismo": "Institut Municipal de Mercats de Barcelona",
+      "municipio": "",
+      "provincia": "Barcelona",
+      "importe": 43560.0,
+      "importe_formateado": "43.560 €",
+      "iva_incluido": false,
+      "cpv": [
+        "79822500"
+      ],
+      "categoria": "Servicios profesionales",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-18",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/5cc4f138-4419-42e1-a2ca-6c8482ae57fd/300981436"
+    },
+    {
       "id": "98/26 RTPA",
       "titulo": "Servicio auxiliar de dirección de fotografía y servicio auxiliar de iluminación y escenografía para Radiotelevisión del Principado de Asturias (RTPA)",
       "resumen": "",
@@ -3855,6 +5558,25 @@
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=B1nu%2BR0qNJPpxJFXpLZ%2B2A%3D%3D"
     },
     {
+      "id": "B3202026000118",
+      "titulo": "Servei de camió grua amb conductor pels treballs de manteniment del municipi de Malgrat de Mar",
+      "resumen": "",
+      "organismo": "Ajuntament de Malgrat de Mar",
+      "municipio": "",
+      "provincia": "Barcelona",
+      "importe": 30000.0,
+      "importe_formateado": "30.000 €",
+      "iva_incluido": false,
+      "cpv": [
+        "60112000"
+      ],
+      "categoria": "Transporte y logística",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-18",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/df6c8767-3eba-4e2c-9e12-7ed08f6175d5/300980159"
+    },
+    {
       "id": "SER-26-0403-OSA",
       "titulo": "Servicios de transporte de viajeros para traslado de mutualistas de umivale Activa en la provincia de Teruel",
       "resumen": "",
@@ -3892,6 +5614,25 @@
       "fecha_limite": "2027-01-18",
       "estado": "Abierta",
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0xff0EEjTEn%2Fa9DgO%2BoYKQ%3D%3D"
+    },
+    {
+      "id": "B3302026000106",
+      "titulo": "Subministrament de munició de dotació i pràctiques de tir de la Policia Local de Malgrat de Mar i elements complementaris de la galeria de tir",
+      "resumen": "",
+      "organismo": "Ajuntament de Malgrat de Mar",
+      "municipio": "",
+      "provincia": "Barcelona",
+      "importe": 24000.0,
+      "importe_formateado": "24.000 €",
+      "iva_incluido": false,
+      "cpv": [
+        "35330000"
+      ],
+      "categoria": "Suministros",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-18",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/62e2503a-d07e-42de-b72f-2e12776dcd3f/300980154"
     },
     {
       "id": "65/2026",
@@ -3949,6 +5690,25 @@
       "fecha_limite": "2027-01-19",
       "estado": "Abierta",
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=x0VGCC0hfSJJ8Trn0ZPzLw%3D%3D"
+    },
+    {
+      "id": "AIC.2026.OBR.01",
+      "titulo": "Ejecución de las obras de modificación del laboratorio de investigación de sistemas energéticos para vehículos eléctricos en la parcela 2A-3 del Complejo AIC en Boroa",
+      "resumen": "",
+      "organismo": "Fundación AIC Automotive Intelligence Center -Comisión Ejecutiva",
+      "municipio": "",
+      "provincia": "Bizkaia",
+      "importe": 2191038.28,
+      "importe_formateado": "2.191.038,28 €",
+      "iva_incluido": false,
+      "cpv": [
+        "45453100"
+      ],
+      "categoria": "Reformas y obras",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-19",
+      "estado": "Abierta",
+      "url_oficial": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso776807/es_doc/index.html"
     },
     {
       "id": "TSA0084632",
@@ -4271,6 +6031,25 @@
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=sUgxqyqNjhs4NavIWzMcHA%3D%3D"
     },
     {
+      "id": "1004_0005-CP01-2026-000245",
+      "titulo": "CI BURLADA FP-Acondicionamiento aulas talles de hostelería (cafetería y comedor)",
+      "resumen": "",
+      "organismo": "el director general de Infraestructuras, Digitalización y Servicios Educativos",
+      "municipio": "",
+      "provincia": "Navarra",
+      "importe": 412785.6,
+      "importe_formateado": "412.785,60 €",
+      "iva_incluido": false,
+      "cpv": [
+        "45214000"
+      ],
+      "categoria": "Reformas y obras",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-20",
+      "estado": "Abierta",
+      "url_oficial": "https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=261223060816BD889837"
+    },
+    {
       "id": "SEC 010/2026-2268",
       "titulo": "Obra que comprende redacción de proyecto y ejecución de obra de limpieza y encauzamiento del arroyo de Salar a su paso por el BIC Villa Romana",
       "resumen": "",
@@ -4401,6 +6180,44 @@
       "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/b64b59ee-21ca-4302-aa74-fccfc6d5b696/300980512"
     },
     {
+      "id": "8040_ 362912W",
+      "titulo": "Suministroy montaje de nuevo sistema de juegos infantiles en varios emplazamientos de Murchante",
+      "resumen": "",
+      "organismo": "Alcalde del Ayuntamiento de Murchante",
+      "municipio": "",
+      "provincia": "Navarra",
+      "importe": 117000.0,
+      "importe_formateado": "117.000 €",
+      "iva_incluido": false,
+      "cpv": [
+        "43325000"
+      ],
+      "categoria": "Suministros",
+      "fecha_publicacion": "2026-12-28",
+      "fecha_limite": "2027-01-20",
+      "estado": "Abierta",
+      "url_oficial": "https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=261218142904C421E83E"
+    },
+    {
+      "id": "1000_0005-CP01-2026-000262",
+      "titulo": "Contrato del servicio de realización de labores de Comunicación relativas a Seguridad y Emergencias durante 2027",
+      "resumen": "",
+      "organismo": "Dirección General de Comunicación y Relaciones Institucionales",
+      "municipio": "",
+      "provincia": "Navarra",
+      "importe": 69915.6,
+      "importe_formateado": "69.915,60 €",
+      "iva_incluido": false,
+      "cpv": [
+        "92400000"
+      ],
+      "categoria": "Servicios profesionales",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-20",
+      "estado": "Abierta",
+      "url_oficial": "https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=261223134456AB49D25C"
+    },
+    {
       "id": "10/2026",
       "titulo": "4º Fase rehabilitación centro social municipal.",
       "resumen": "",
@@ -4476,6 +6293,45 @@
       "fecha_limite": "2027-01-20",
       "estado": "Abierta",
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Q0pT6H8l6MWzz8fXU2i3eQ%3D%3D"
+    },
+    {
+      "id": "CONSER-0353/2026",
+      "titulo": "Constitueix l'objecte de la present licitació la convocatòria i desenvolupament d'un Concurs de Projectes amb intervenció de Jurat, sota lema i amb participació oberta, d'acord amb el que preveu la normativa de contractació del sector públic, amb la finalitat de seleccionar la millor proposta conceptual, estratègica i tècnica per a la definició d'un nou Parc de Ciutat a l'oest del municipi de Reus.",
+      "resumen": "",
+      "organismo": "Ajuntament de Reus",
+      "municipio": "",
+      "provincia": "Tarragona",
+      "importe": 35422.64,
+      "importe_formateado": "35.422,64 €",
+      "iva_incluido": false,
+      "cpv": [
+        "71242000",
+        "71000000"
+      ],
+      "categoria": "Servicios profesionales",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-20",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/08285855-1749-4261-b0a3-de27b32d2b70/300981003"
+    },
+    {
+      "id": "2026-152-CL-GOAP",
+      "titulo": "Subministrament d'una embarcació destinada a tasques de suport i treball per a Marina de Badalona, S.A.",
+      "resumen": "",
+      "organismo": "Marina de Badalona S.A.",
+      "municipio": "",
+      "provincia": "Barcelona",
+      "importe": 31000.0,
+      "importe_formateado": "31.000 €",
+      "iva_incluido": false,
+      "cpv": [
+        "34522300"
+      ],
+      "categoria": "Suministros",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-20",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/d4da21d4-1bcd-4179-b994-85e71201205f/300980983"
     },
     {
       "id": "5100076326 Serv Desa Contin Comp Contrato Lote 1",
@@ -4562,6 +6418,45 @@
       "fecha_limite": "2027-01-21",
       "estado": "Abierta",
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=8za6UMiwMTTLIx6q1oPaMg%3D%3D"
+    },
+    {
+      "id": "2026/01742",
+      "titulo": "Suministro equipamiento alta tecnología para el edificio Protonterapia_Euskadi",
+      "resumen": "",
+      "organismo": "OSAKIDETZA - Servicio Vasco de Salud -Director General",
+      "municipio": "",
+      "provincia": "Álava",
+      "importe": 8435000.0,
+      "importe_formateado": "8.435.000 €",
+      "iva_incluido": false,
+      "cpv": [
+        "33100000"
+      ],
+      "categoria": "Suministros",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-21",
+      "estado": "Abierta",
+      "url_oficial": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/exposakisap2026001742/es_doc/index.html"
+    },
+    {
+      "id": "2026/000050463",
+      "titulo": "L'objecte del contracte és la prestació del servei de manteniment integral de les instal·lacions dels sistemes de regulació del trànsit i de la xarxa de comunicacions per fibra òptica. Això inclou el manteniment preventiu (inspeccions i verificacions normatives), el manteniment correctiu (reparació d'avaries i reposició de material) i el manteniment evolutiu (adaptació a noves necessitats), així com els treballs de millora, ajuda a l’explotació i assessorament tècnic.",
+      "resumen": "",
+      "organismo": "Ajuntament de Mataró",
+      "municipio": "",
+      "provincia": "Barcelona",
+      "importe": 1320170.66,
+      "importe_formateado": "1.320.170,66 €",
+      "iva_incluido": false,
+      "cpv": [
+        "45316210",
+        "50232000"
+      ],
+      "categoria": "Reformas y obras",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-21",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/0f13cf9f-432a-47aa-a3f9-5e35a4dbcce6/300980674"
     },
     {
       "id": "ADM1-2026-0000003957",
@@ -4844,6 +6739,25 @@
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=p5Jj6YRrj09VYjgxA4nMUw%3D%3D"
     },
     {
+      "id": "C/253/2026",
+      "titulo": "El objeto del contrato es la prestación de los servicios de diseño, montaje, decoración, soporte técnico, asistencia, mantenimiento y desmontaje necesarios para el stand agrupado de empresas asturianas en el stand institucional de Asturias en Salón Gourmets de Madrid 2027.",
+      "resumen": "",
+      "organismo": "Direccion General de la Sociedad de Promoción Exterior del Principado de Asturias, S.A. (ASTUREX)",
+      "municipio": "Madrid",
+      "provincia": "Asturias",
+      "importe": 130000.0,
+      "importe_formateado": "130.000 €",
+      "iva_incluido": false,
+      "cpv": [
+        "79950000"
+      ],
+      "categoria": "Servicios profesionales",
+      "fecha_publicacion": "2026-12-27",
+      "fecha_limite": "2027-01-21",
+      "estado": "Abierta",
+      "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=XDzR0529Z5h6nTs9LZ9RhQ%3D%3D"
+    },
+    {
       "id": "58/2026",
       "titulo": "Servicio de formación taurina y de los gastos derivados de la organización de los actos taurinos y actividades que apruebe el O.A.L. Escuela Taurina de Castellón",
       "resumen": "",
@@ -4927,6 +6841,25 @@
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=yLVO3yUaF3zECtSnloz%2BZQ%3D%3D"
     },
     {
+      "id": "AM PA SUM 09/2026 - A/SUM-041882/2026",
+      "titulo": "La adquisición de Sistemas implantables de estimulación e infusión para tratamiento del dolor crónico, así como el material específico para su implantación, con destino a los Hospitales del Servicio Madrileño de Salud",
+      "resumen": "",
+      "organismo": "Agencia de Contratación Sanitaria de la Comunidad de Madrid",
+      "municipio": "",
+      "provincia": "Madrid",
+      "importe": 5433238.86,
+      "importe_formateado": "5.433.238,86 €",
+      "iva_incluido": false,
+      "cpv": [
+        "33184100"
+      ],
+      "categoria": "Suministros",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-22",
+      "estado": "Abierta",
+      "url_oficial": "https://contratos-publicos.comunidad.madrid/contrato-publico/suministro-sistemas-implantables-estimulacion-e-infusion-tratamiento-dolor-cronico"
+    },
+    {
       "id": "AHC-2027-19",
       "titulo": "AHC-2027-19 Contratación de diversas pólizas multirriesgo para que cubran las pérdidas y/o daños materiales de los bienes muebles e inmuebles y daños personales que constituyen su patrimonio, así como aquél que gestiona en nombre ajeno.",
       "resumen": "",
@@ -4944,6 +6877,48 @@
       "fecha_limite": "2027-01-22",
       "estado": "Abierta",
       "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/021c30a6-8f48-4a42-bd6f-89b44a927b5e/300981363"
+    },
+    {
+      "id": "CONTR 2026 0000357097",
+      "titulo": "Suministro de maquinaria pesada para dispositivo de prevencion y extincion",
+      "resumen": "",
+      "organismo": "Agencia de Emergencias de Andalucía",
+      "municipio": "",
+      "provincia": "Andalucía",
+      "importe": 4985600.0,
+      "importe_formateado": "4.985.600 €",
+      "iva_incluido": false,
+      "cpv": [
+        "43211000",
+        "34134100"
+      ],
+      "categoria": "Suministros",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-22",
+      "estado": "Abierta",
+      "url_oficial": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1042769"
+    },
+    {
+      "id": "PA S 26-012",
+      "titulo": "Gestión Integral De Los Servicios De Alimentación De Pacientes, Comedor De Personal, Cafetería De Público Y Máquinas Expendedoras De Bebidas Y Productos Sólidos Alimentarios Para El Hospital Universitario De Fuenlabrada Y Centro De Especialidades “El Arroyo”",
+      "resumen": "",
+      "organismo": "Hospital Universitario de Fuenlabrada",
+      "municipio": "",
+      "provincia": "Madrid",
+      "importe": 4602752.27,
+      "importe_formateado": "4.602.752,27 €",
+      "iva_incluido": false,
+      "cpv": [
+        "55330000",
+        "55300000",
+        "55100000",
+        "55523000"
+      ],
+      "categoria": "Hostelería y catering",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-22",
+      "estado": "Abierta",
+      "url_oficial": "https://contratos-publicos.comunidad.madrid/contrato-publico/gestion-integral-servicios-alimentacion-pacientes-comedor-personal-cafeteria"
     },
     {
       "id": "2026-194",
@@ -4988,6 +6963,25 @@
       "fecha_limite": "2027-01-22",
       "estado": "Abierta",
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ht73DCAIIcGzz8fXU2i3eQ%3D%3D"
+    },
+    {
+      "id": "607.2026.085",
+      "titulo": "Obres relatives al projecte executiu de remodelació dels interiors de la Guineueta Fase 4.1, al barri de la Guineueta, al districte de Nou Barris, a Barcelona.",
+      "resumen": "",
+      "organismo": "Barcelona d'Infraestructures Municipals SA",
+      "municipio": "",
+      "provincia": "Barcelona",
+      "importe": 2782917.25,
+      "importe_formateado": "2.782.917,25 €",
+      "iva_incluido": false,
+      "cpv": [
+        "45233140"
+      ],
+      "categoria": "Reformas y obras",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-22",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/4e5960b5-4d61-43da-8399-09bcb1801f34/300981248"
     },
     {
       "id": "1007/2026",
@@ -5053,6 +7047,25 @@
       "fecha_limite": "2027-01-22",
       "estado": "Abierta",
       "url_oficial": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso776928/es_doc/index.html"
+    },
+    {
+      "id": "CONTR 2026 0000357438",
+      "titulo": "Suministro motodesbrozadoras para trabajos forestales - ema infoca",
+      "resumen": "",
+      "organismo": "Agencia de Emergencias de Andalucía",
+      "municipio": "",
+      "provincia": "Andalucía",
+      "importe": 880000.0,
+      "importe_formateado": "880.000 €",
+      "iva_incluido": false,
+      "cpv": [
+        "16600000"
+      ],
+      "categoria": "Suministros",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-22",
+      "estado": "Abierta",
+      "url_oficial": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1042673"
     },
     {
       "id": "CONTR 2026 0000400467",
@@ -5140,6 +7153,47 @@
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=93RGU9%2B0zYvL1rX3q%2FMAPA%3D%3D"
     },
     {
+      "id": "Progeser_1",
+      "titulo": "L’objecte del contracte és la renovació integral del sistema de parquímetres del servei d’estacionament regulat en superfície gestionat per la Sociedad Municipal Mixta de Promoción y Gestión de Servicios de Esplugues de Llobregat, SA (en endavant PROGESER)",
+      "resumen": "",
+      "organismo": "Ajuntament d'Esplugues de Llobregat",
+      "municipio": "",
+      "provincia": "Barcelona",
+      "importe": 580000.0,
+      "importe_formateado": "580.000 €",
+      "iva_incluido": false,
+      "cpv": [
+        "51214000",
+        "50324100",
+        "34926000",
+        "38730000"
+      ],
+      "categoria": "Limpieza y mantenimiento",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-22",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/es/detall-publicacio/4151247a-39d4-4bd4-aa6e-f019f529ec04/300977166"
+    },
+    {
+      "id": "CONTR 2026 0000357650",
+      "titulo": "Suministro 25 biotrituradoras forestales dispositivo prevencion y extincion",
+      "resumen": "",
+      "organismo": "Agencia de Emergencias de Andalucía",
+      "municipio": "",
+      "provincia": "Andalucía",
+      "importe": 578843.0,
+      "importe_formateado": "578.843 €",
+      "iva_incluido": false,
+      "cpv": [
+        "16600000"
+      ],
+      "categoria": "Suministros",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-22",
+      "estado": "Abierta",
+      "url_oficial": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1042670"
+    },
+    {
       "id": "202600000280",
       "titulo": "Servicio de gestión y ejecución del mantenimiento correctivo y preventivo de inmuebles responsabilidad del INVIED O.A. en el Área de Patrimonio de Ceuta",
       "resumen": "",
@@ -5180,6 +7234,25 @@
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=iM8bsB6X4wEadbH3CysQuQ%3D%3D"
     },
     {
+      "id": "SE/14/26",
+      "titulo": "Redacción del Proyecto de Ejecución y Dirección Facultativa de las obras de ampliación del IES ZUBIRI-MANTEO BHI de Donostia (Gipuzkoa)",
+      "resumen": "",
+      "organismo": "Gobierno Vasco-Dirección de Gestión Económica",
+      "municipio": "",
+      "provincia": "Gipuzkoa",
+      "importe": 500000.0,
+      "importe_formateado": "500.000 €",
+      "iva_incluido": false,
+      "cpv": [
+        "71200000"
+      ],
+      "categoria": "Servicios profesionales",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-22",
+      "estado": "Abierta",
+      "url_oficial": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso768427/es_doc/index.html"
+    },
+    {
       "id": "33/2026-IAF",
       "titulo": "Asistencia técnica especializada para la dinamización del foro de la infancia y la adolescencia y el desarrollo de procesos participativos con niños, niñas y adolescentes en la Comunidad Autónoma de Euskadi",
       "resumen": "",
@@ -5197,6 +7270,26 @@
       "fecha_limite": "2027-01-22",
       "estado": "Abierta",
       "url_oficial": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso771814/es_doc/index.html"
+    },
+    {
+      "id": "2026/129",
+      "titulo": "Execució de les obres per a la substitució dels ascensors amb RAE 20747-B, 20748-B, i 20749-B de l’Edifici Vell de les facultats de Física i de Química. En aplicació de la Instrucció Tècnica Complementària ITC AEM 1 “Ascensors”, reguladora de la posada en servei, modificació i manteniment i inspecció dels ascensors, com també l’increment de la seguretat del parc d’ascensors existent, aprovada pel Reial Decret 355/2024, de 2 d’abril, i publicada al BOE en data 13 d’abril de 2024. Instrucció que obliga a l’actualització i posada en norma dels ascensors que han quedat obsolets, d’acord amb el que es descriu en el projecte executiu. El projecte contempla dotar aquest edifici amb tres nous ascensors adaptats a les necessitats actuals del centre, amb les mesures de seguretat d’acord amb la normativa actual, amb un ajust en les qualitats dels materials i als fluxos d’usuaris de l’edifici. Aconseguint una millora en les instal·lacions, més prestacions tècniques i un millor servei als usuaris. L’objecte del contracte també inclou el servei de manteniment a tot risc dels ascensors, per un període de 2 anys.",
+      "resumen": "",
+      "organismo": "Universitat de Barcelona",
+      "municipio": "",
+      "provincia": "Barcelona",
+      "importe": 433714.3,
+      "importe_formateado": "433.714,30 €",
+      "iva_incluido": false,
+      "cpv": [
+        "50750000",
+        "45313100"
+      ],
+      "categoria": "Limpieza y mantenimiento",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-22",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/02423b55-531a-4671-912b-9bf7079b56ec/300981016"
     },
     {
       "id": "202600000301",
@@ -5303,6 +7396,45 @@
       "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/253401fc-d670-4b88-8589-987762d7d091/300973587"
     },
     {
+      "id": "BE-2027-214",
+      "titulo": "Obres per a la reforma de la instal·lació de climatització a la residència de persones amb discapacitat intel·lectual el Tamariu (El Prat de Llobregat)",
+      "resumen": "",
+      "organismo": "Departament de Drets Socials i Inclusió",
+      "municipio": "",
+      "provincia": "Barcelona",
+      "importe": 387843.42,
+      "importe_formateado": "387.843,42 €",
+      "iva_incluido": false,
+      "cpv": [
+        "45331220"
+      ],
+      "categoria": "Reformas y obras",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-22",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/fe0d27d7-fa57-4182-b32a-bc23e3957438/300979599"
+    },
+    {
+      "id": "UdG-2026-0034",
+      "titulo": "Obres de substitució dels controladors siemens per nous controladors als edificis ciències, P2 i P4 de l’Escola Politècnica de la Universitat de Girona.",
+      "resumen": "",
+      "organismo": "Universitat de Girona",
+      "municipio": "",
+      "provincia": "Girona",
+      "importe": 374765.55,
+      "importe_formateado": "374.765,55 €",
+      "iva_incluido": false,
+      "cpv": [
+        "45311000",
+        "38570000"
+      ],
+      "categoria": "Reformas y obras",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-22",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/42bbf7af-1fa4-41e7-b3dd-dd1f47700efa/300977060"
+    },
+    {
       "id": "E2026-006",
       "titulo": "Suministro mediante arrendamiento con opción de compra, sin mantenimiento de un camión recolector compactador de carga lateral",
       "resumen": "",
@@ -5343,6 +7475,25 @@
       "fecha_limite": "2027-01-22",
       "estado": "Abierta",
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0j8Io6ZGBPC8ebB%2FXTwy0A%3D%3D"
+    },
+    {
+      "id": "B031-2026-00002",
+      "titulo": "Servicio de redacción de proyecto técnico para ejecución de itinerario accesible",
+      "resumen": "",
+      "organismo": "Ayuntamiento Elantxobe-Pleno",
+      "municipio": "",
+      "provincia": "Bizkaia",
+      "importe": 354641.75,
+      "importe_formateado": "354.641,75 €",
+      "iva_incluido": false,
+      "cpv": [
+        "71242000"
+      ],
+      "categoria": "Servicios profesionales",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-22",
+      "estado": "Abierta",
+      "url_oficial": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expgebizkaia3782587/es_doc/index.html"
     },
     {
       "id": "26514/2026",
@@ -5408,6 +7559,26 @@
       "fecha_limite": "2027-01-22",
       "estado": "Abierta",
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=TQSWOY1CfbfXOjazN1Dw9Q%3D%3D"
+    },
+    {
+      "id": "96/2026",
+      "titulo": "L’objecte del contracte és la prestació del servei de transport i tractament dels lixiviats del dipòsit controlat de residus de l’Urgell.",
+      "resumen": "",
+      "organismo": "Consorci per a la Gestió dels Residus Urbans de l'Urgell",
+      "municipio": "",
+      "provincia": "Lleida",
+      "importe": 298800.0,
+      "importe_formateado": "298.800 €",
+      "iva_incluido": false,
+      "cpv": [
+        "90513000",
+        "90512000"
+      ],
+      "categoria": "Limpieza y mantenimiento",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-22",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/4663fe34-954f-45e8-97e6-49ae214f91eb/300981001"
     },
     {
       "id": "2409/26",
@@ -5556,6 +7727,30 @@
       "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/8bd00796-0151-4506-8d20-cea508c2276e/300980200"
     },
     {
+      "id": "3316/2026",
+      "titulo": "“Adecuación de la Zona Deportiva y Construcción de dos Pistas de Pádel”",
+      "resumen": "",
+      "organismo": "Junta de Gobierno del Ayuntamiento de Alquerías del Niño Perdido",
+      "municipio": "Alquerías del Niño Perdido",
+      "provincia": "Castellón",
+      "importe": 150299.26,
+      "importe_formateado": "150.299,26 €",
+      "iva_incluido": false,
+      "cpv": [
+        "45212200",
+        "45342000",
+        "45311000",
+        "45236110",
+        "45316100",
+        "45232410"
+      ],
+      "categoria": "Reformas y obras",
+      "fecha_publicacion": "2026-12-27",
+      "fecha_limite": "2027-01-22",
+      "estado": "Abierta",
+      "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=q49qfwI8F3saF6cS8TCh%2FA%3D%3D"
+    },
+    {
       "id": "2026/080.SUM.ABR.MC",
       "titulo": "Suministro de gases envasados y de pequeño material inventariable, el alquiler de botellas y depósito fijo, así como el servicio de gestión del Centro de Servicios",
       "resumen": "",
@@ -5573,6 +7768,25 @@
       "fecha_limite": "2027-01-22",
       "estado": "Abierta",
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Sm%2By%2FRcK2QEIYE3ZiZ%2BxmQ%3D%3D"
+    },
+    {
+      "id": "9-ES-557/2026 2LIC",
+      "titulo": "Servicios de levantamiento de inventario de activos de las vías ciclistas forales de la Diputación Foral de Gipuzkoa (9-ES-557/2026 2LIC)",
+      "resumen": "",
+      "organismo": "Diputación Foral de Gipuzkoa-Diputado/a Foral de Infraestructuras Viarias",
+      "municipio": "",
+      "provincia": "Gipuzkoa",
+      "importe": 130281.26,
+      "importe_formateado": "130.281,26 €",
+      "iva_incluido": false,
+      "cpv": [
+        "71351810"
+      ],
+      "categoria": "Servicios profesionales",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-22",
+      "estado": "Abierta",
+      "url_oficial": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso776995/es_doc/index.html"
     },
     {
       "id": "ERPC-2026-77",
@@ -5765,6 +7979,44 @@
       "fecha_limite": "2027-01-23",
       "estado": "Abierta",
       "url_oficial": "https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=261223143310A1E8172B"
+    },
+    {
+      "id": "27/2026",
+      "titulo": "L’objecte del contracte el constitueix la prestació dels serveis de corredoria d’assegurances per al Grup l’Institut Català de Finances i les empreses i entitats en les quals participa en el 100% del capital social, segons les característiques i requisits descrits al Plec de Prescripcions Tècniques.",
+      "resumen": "",
+      "organismo": "Institut Català de Finances (ICF)",
+      "municipio": "",
+      "provincia": "Barcelona",
+      "importe": 22500.0,
+      "importe_formateado": "22.500 €",
+      "iva_incluido": false,
+      "cpv": [
+        "66518100"
+      ],
+      "categoria": "Servicios profesionales",
+      "fecha_publicacion": "2026-12-27",
+      "fecha_limite": "2027-01-23",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/95992f24-e8e8-456a-ac7d-9ae5ccd6655a/300982614"
+    },
+    {
+      "id": "25/2026",
+      "titulo": "Execució dels treballs corresponents al projecte del nou edifici d'oficines a la planta de valorització energètica de Tarragona.",
+      "resumen": "",
+      "organismo": "Mancomunitat per a la gestió integral de residus urbans",
+      "municipio": "",
+      "provincia": "Tarragona",
+      "importe": 3380978.66,
+      "importe_formateado": "3.380.978,66 €",
+      "iva_incluido": false,
+      "cpv": [
+        "45213150"
+      ],
+      "categoria": "Reformas y obras",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-24",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/5afcd9ed-99df-44d1-9005-1b2ca6906f24/300974047"
     },
     {
       "id": "2026/040415",
@@ -6241,6 +8493,26 @@
       "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/5c3550d3-a2e0-46e0-a9a6-f968ce4074ff/300977675"
     },
     {
+      "id": "172-2026",
+      "titulo": "Servicio de diseño y evaluación del potencial directivo y técnico mediante metodología development centre",
+      "resumen": "",
+      "organismo": "Canal de Isabel II, S.A.",
+      "municipio": "",
+      "provincia": "Madrid",
+      "importe": 400000.0,
+      "importe_formateado": "400.000 €",
+      "iva_incluido": false,
+      "cpv": [
+        "79635000",
+        "79414000"
+      ],
+      "categoria": "Servicios profesionales",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-25",
+      "estado": "Abierta",
+      "url_oficial": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-diseno-evaluacion-potencial-directivo-tecnico-metodologia-development"
+    },
+    {
       "id": "2026/0059/071/02",
       "titulo": "Asistencia técnica en materias relativas a la defensa de la propiedad pública de terrenos situados en montes demaniales del Territorio Histórico de Bizkaia.",
       "resumen": "",
@@ -6277,6 +8549,25 @@
       "fecha_limite": "2027-01-25",
       "estado": "Abierta",
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=bQrgkbnuDgOopEMYCmrbmw%3D%3D"
+    },
+    {
+      "id": "41250/2026",
+      "titulo": "Servicio de ayuda a domicilio",
+      "resumen": "",
+      "organismo": "Junta de Gobierno del Ayuntamiento Las Rozas",
+      "municipio": "Las Rozas de Madrid",
+      "provincia": "Madrid",
+      "importe": 369778.12,
+      "importe_formateado": "369.778,12 €",
+      "iva_incluido": false,
+      "cpv": [
+        "85312000"
+      ],
+      "categoria": "Servicios profesionales",
+      "fecha_publicacion": "2026-12-27",
+      "fecha_limite": "2027-01-25",
+      "estado": "Abierta",
+      "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=nf%2Br1jg5zAJ70UvEyYJSGw%3D%3D"
     },
     {
       "id": "PSS/2026/0000155879",
@@ -6579,6 +8870,48 @@
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=iJUBtYVH12mFQ%2FlhRK79lA%3D%3D"
     },
     {
+      "id": "51/2026/P2CONTR",
+      "titulo": "Serveis de millora paisatgística i transformació sostenible de zones verdes municipals i plantació d’arbrat",
+      "resumen": "",
+      "organismo": "Ajuntament de Sant Quirze del Vallès",
+      "municipio": "",
+      "provincia": "Barcelona",
+      "importe": 228507.25,
+      "importe_formateado": "228.507,25 €",
+      "iva_incluido": false,
+      "cpv": [
+        "77310000",
+        "77211500"
+      ],
+      "categoria": "Limpieza y mantenimiento",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-25",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/842be841-732f-4528-979b-28e849b56b70/300981060"
+    },
+    {
+      "id": "38397/2026",
+      "titulo": "El objeto del contrato es la adquisición, a través de un vendedor autorizado, de suministro o adquisición y migración de licencias de Microsoft 365",
+      "resumen": "",
+      "organismo": "Alcaldía del Ayuntamiento de Arrecife",
+      "municipio": "Arrecife",
+      "provincia": "Las Palmas",
+      "importe": 225184.32,
+      "importe_formateado": "225.184,32 €",
+      "iva_incluido": false,
+      "cpv": [
+        "48218000",
+        "48422000",
+        "48219700",
+        "48920000"
+      ],
+      "categoria": "Informática y tecnología",
+      "fecha_publicacion": "2026-12-27",
+      "fecha_limite": "2027-01-25",
+      "estado": "Abierta",
+      "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=CChxSy1QTPzE6P%2FuLemXRw%3D%3D"
+    },
+    {
       "id": "LIC-2026-70",
       "titulo": "Serveis de manteniment hardware i software dels equips de comunicacions per a la Universitat Politècnica de Catalunya i grup UPC",
       "resumen": "",
@@ -6618,6 +8951,54 @@
       "fecha_limite": "2027-01-25",
       "estado": "Abierta",
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ucHZxeJ6mbTIGlsa0Wad%2Bw%3D%3D"
+    },
+    {
+      "id": "CONTR 2026 0000344501",
+      "titulo": "Mantenimiento de plataforma demostradora y entorno de experimentación cloud",
+      "resumen": "",
+      "organismo": "Consejería de Sostenibilidad y Medio Ambiente. Secretaría General de Medio Ambiente y Cambio Climático (En Transición)",
+      "municipio": "",
+      "provincia": "Sevilla",
+      "importe": 207703.82,
+      "importe_formateado": "207.703,82 €",
+      "iva_incluido": false,
+      "cpv": [
+        "72300000",
+        "72320000",
+        "72200000",
+        "90714100",
+        "38221000",
+        "72220000",
+        "72310000",
+        "72240000",
+        "72322000"
+      ],
+      "categoria": "Informática y tecnología",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-25",
+      "estado": "Abierta",
+      "url_oficial": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1043105"
+    },
+    {
+      "id": "2026/0043043",
+      "titulo": "Redacció d’un màxim de vuit programes memòria d’intervenció integral per accedir al finançament previst a la Llei 11/2022, de 29 de desembre, de millorament urbà, ambiental i social dels barris i les viles, dividits en 3 lots",
+      "resumen": "",
+      "organismo": "Diputació de Barcelona",
+      "municipio": "",
+      "provincia": "Barcelona",
+      "importe": 200460.0,
+      "importe_formateado": "200.460 €",
+      "iva_incluido": false,
+      "cpv": [
+        "90713000",
+        "71410000",
+        "71240000"
+      ],
+      "categoria": "Servicios profesionales",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-25",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/e4c2fbba-5f05-4252-8534-765a440ec11c/300981021"
     },
     {
       "id": "04101/2026/275-SEROB",
@@ -7185,6 +9566,26 @@
       "url_oficial": "https://www.contratosdegalicia.gal/licitacion?N=829938"
     },
     {
+      "id": "V-11/26-14",
+      "titulo": "Servicio de vigilancia y control de accesos en las instalaciones del Área de Explotación en Tentegorra, Oficinas centrales y Parque Rafael de la Cerda de la Mancomunidad de los Canales del Taibilla, años 2027-2029 (MU/Cartagena)",
+      "resumen": "",
+      "organismo": "Comité Ejecutivo de la Mancomunidad de los Canales del Taibilla",
+      "municipio": "Cartagena",
+      "provincia": "Murcia",
+      "importe": 1807181.98,
+      "importe_formateado": "1.807.181,98 €",
+      "iva_incluido": false,
+      "cpv": [
+        "79710000",
+        "79714000"
+      ],
+      "categoria": "Servicios profesionales",
+      "fecha_publicacion": "2026-12-27",
+      "fecha_limite": "2027-01-27",
+      "estado": "Abierta",
+      "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0NaIVd39GJWTylGzYmBF9Q%3D%3D"
+    },
+    {
       "id": "37/2027",
       "titulo": "Servicios de asistencia para el soporte operacional del Sistema de Información Poblacional, de la tarjeta sanitaria SIP, asistencia a la Conselleria de Sanidad en la capacitación de operadores en aplicativo SIP y comunicación interna, y del Mapa Sanitario de la Comunidad Valenciana.",
       "resumen": "",
@@ -7350,6 +9751,25 @@
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=fIDJalxJeW6P66GS%2BONYvQ%3D%3D"
     },
     {
+      "id": "CONTR/2026/0000000739",
+      "titulo": "Serveis d’assistència tècnica per a la realització d’ajusts i assajos a les proteccions feeder, EDL i DDL per a les Subcentrals de la línies Barcelona- Vallès, Llobregat-Anoia i la Vall de Núria de Ferrocarrils de la Generalitat de Catalunya (Ref. PO159/26)",
+      "resumen": "",
+      "organismo": "Ferrocarrils de la Generalitat de Catalunya",
+      "municipio": "",
+      "provincia": "Barcelona",
+      "importe": 118166.5,
+      "importe_formateado": "118.166,50 €",
+      "iva_incluido": false,
+      "cpv": [
+        "71631000"
+      ],
+      "categoria": "Servicios profesionales",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-27",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/e323d735-9dc3-4ca0-ab73-0a5396e1401d/300981389"
+    },
+    {
       "id": "979/2026",
       "titulo": "Servicio de limpieza y desbrozado de solares municipales y zonas públicas del término municipal de Salamanca.",
       "resumen": "",
@@ -7387,6 +9807,25 @@
       "fecha_limite": "2027-01-28",
       "estado": "Abierta",
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=2UG1DzZud%2BvgL1BHd3qjQA%3D%3D"
+    },
+    {
+      "id": "C02/013/2026",
+      "titulo": "Contratación de OPC (organizador profesional de congresos) para la organización del 14.º Congreso Mundial de Educación Ambiental WEEC 2028.",
+      "resumen": "",
+      "organismo": "Gobierno Vasco-Dirección de Servicios",
+      "municipio": "",
+      "provincia": "Bizkaia",
+      "importe": 1601124.01,
+      "importe_formateado": "1.601.124,01 €",
+      "iva_incluido": false,
+      "cpv": [
+        "79950000"
+      ],
+      "categoria": "Servicios profesionales",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-28",
+      "estado": "Abierta",
+      "url_oficial": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso720652/es_doc/index.html"
     },
     {
       "id": "1937987Z",
@@ -7610,6 +10049,25 @@
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ISvN3O4otkReKgd8LfVV9g%3D%3D"
     },
     {
+      "id": "2026-45",
+      "titulo": "Obra de reforma integral d’un local per a les consultes externes de pediatria, odontologia i l’àrea administrativa del Consorci d'Atenció Primària de Salut Barcelona Esquerra (CAPSBE).",
+      "resumen": "",
+      "organismo": "Consorci d'Atenció Primària de Salut Barcelona Esquerra",
+      "municipio": "",
+      "provincia": "Barcelona",
+      "importe": 1977601.11,
+      "importe_formateado": "1.977.601,11 €",
+      "iva_incluido": false,
+      "cpv": [
+        "45215100"
+      ],
+      "categoria": "Reformas y obras",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-29",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/984962e0-e916-4020-879e-2491a7d855fa/300980794"
+    },
+    {
       "id": "2026/SP03032003/00002691E",
       "titulo": "Hospital Central de la Defensa «Gómez Ulla» / Reforma edificio de maternidad",
       "resumen": "",
@@ -7627,6 +10085,25 @@
       "fecha_limite": "2027-01-29",
       "estado": "Abierta",
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ew7Ln6rS49%2BP66GS%2BONYvQ%3D%3D"
+    },
+    {
+      "id": "SE/08/26",
+      "titulo": "Proyecto de ejecución y dirección facultativa de las obras de ampliación del CEIP AMASSORRAIN IKASTOLA HLHI de Donostia (Gipuzkoa)",
+      "resumen": "",
+      "organismo": "Gobierno Vasco-Dirección de Gestión Económica",
+      "municipio": "",
+      "provincia": "Gipuzkoa",
+      "importe": 380000.0,
+      "importe_formateado": "380.000 €",
+      "iva_incluido": false,
+      "cpv": [
+        "71200000"
+      ],
+      "categoria": "Servicios profesionales",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-29",
+      "estado": "Abierta",
+      "url_oficial": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso770215/es_doc/index.html"
     },
     {
       "id": "231226/28 SARA",
@@ -7727,6 +10204,25 @@
       "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/c726d64a-ca3d-45a6-af6a-767dcff865ec/300963728"
     },
     {
+      "id": "CONTR 2026 0000296584",
+      "titulo": "Upps-servicio de gestion y dinamización en el eup venta nueva(cardeña)",
+      "resumen": "",
+      "organismo": "Agencia de Medio Ambiente y Agua de Andalucía",
+      "municipio": "",
+      "provincia": "Córdoba",
+      "importe": 54584.37,
+      "importe_formateado": "54.584,37 €",
+      "iva_incluido": false,
+      "cpv": [
+        "98390000"
+      ],
+      "categoria": "Otros",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-01-29",
+      "estado": "Abierta",
+      "url_oficial": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1043064"
+    },
+    {
       "id": "597/2026",
       "titulo": "Suministro de energía eléctrica y servicio de gestión energética y mantenimiento con garantía total de las instalaciones de alumbrado público exterior y dependencias municipales.",
       "resumen": "",
@@ -7769,6 +10265,47 @@
       "fecha_limite": "2027-02-01",
       "estado": "Abierta",
       "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/92c9821f-4361-47e9-b9e7-70f7ceb8f870/300980584"
+    },
+    {
+      "id": "OP. CAP-22229",
+      "titulo": "Execució de les obres d'ampliació i reforma del Centre d’Atenció Primària Dr. Josep Alsina i Bofill a Palafrugell. Clau: CAP-22229",
+      "resumen": "",
+      "organismo": "Infraestructures de la Generalitat de Catalunya, SAU",
+      "municipio": "",
+      "provincia": "Girona",
+      "importe": 5176547.36,
+      "importe_formateado": "5.176.547,36 €",
+      "iva_incluido": false,
+      "cpv": [
+        "45210000"
+      ],
+      "categoria": "Reformas y obras",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-02-01",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/fa49cdcd-791b-4a23-b103-cdd6d2e47d10/300980651"
+    },
+    {
+      "id": "A/SUM-045308/2025",
+      "titulo": "Adquisición del equipamiento audiovisual e informático, su instalación y puesta en marcha y los servicios profesionales de soporte y mantenimiento para su operación con destino a los nuevos quirófanos del Nuevo Bloque Técnico y de Hospitalización (NBTyH) del Hospital Universitario 12 de Octubre (en adelante H12O) en el marco del proyecto de Quirófanos Inteligentes, posibilitando una correcta atención asistencial por los profesionales de este Centro",
+      "resumen": "",
+      "organismo": "Agencia de Contratación Sanitaria de la Comunidad de Madrid",
+      "municipio": "",
+      "provincia": "Madrid",
+      "importe": 3987455.62,
+      "importe_formateado": "3.987.455,62 €",
+      "iva_incluido": false,
+      "cpv": [
+        "48814000",
+        "48000000",
+        "30200000",
+        "72267000"
+      ],
+      "categoria": "Informática y tecnología",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-02-01",
+      "estado": "Abierta",
+      "url_oficial": "https://contratos-publicos.comunidad.madrid/contrato-publico/contrato-mixto-suministros-servicios-adquisicion-instalacion-puesta-marcha"
     },
     {
       "id": "192/2026",
@@ -7921,6 +10458,25 @@
       "fecha_limite": "2027-02-01",
       "estado": "Abierta",
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ydBTU93QS76FQ%2FlhRK79lA%3D%3D"
+    },
+    {
+      "id": "2026/0033799",
+      "titulo": "Redacció de 17 projectes executius per a l’obertura i manteniment de la franja exterior de protecció d’urbanitzacions i altres nuclis de població",
+      "resumen": "",
+      "organismo": "Diputació de Barcelona",
+      "municipio": "",
+      "provincia": "Barcelona",
+      "importe": 34946.03,
+      "importe_formateado": "34.946,03 €",
+      "iva_incluido": false,
+      "cpv": [
+        "71245000"
+      ],
+      "categoria": "Servicios profesionales",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-02-01",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/0cffb764-59c0-49e3-a218-a03bc25b2a68/300980777"
     },
     {
       "id": "CTTI-2027-31",
@@ -8097,6 +10653,28 @@
       "fecha_limite": "2027-02-03",
       "estado": "Abierta",
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=l62ihNp2noI3vLk2DU2Ddg%3D%3D"
+    },
+    {
+      "id": "CONTR 2026 0000265328",
+      "titulo": "Sº mantenimiento integral explot. sist. automát. inf. hidrolog. saihidrosur",
+      "resumen": "",
+      "organismo": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural. D.G. de Infraestructuras del Agua (En Transición)",
+      "municipio": "",
+      "provincia": "Andalucía",
+      "importe": 4132231.4,
+      "importe_formateado": "4.132.231,40 €",
+      "iva_incluido": false,
+      "cpv": [
+        "45310000",
+        "71356200",
+        "32412100",
+        "48810000"
+      ],
+      "categoria": "Reformas y obras",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-02-04",
+      "estado": "Abierta",
+      "url_oficial": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1043237"
     },
     {
       "id": "4-2026",
@@ -8329,6 +10907,25 @@
       "url_oficial": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso776959/es_doc/index.html"
     },
     {
+      "id": "3671/2026",
+      "titulo": "Ejecución de la obra : Proyecto básico y ejecutivo para las nuevas oficinas del Consell Coamrcal del Baix Penedès",
+      "resumen": "",
+      "organismo": "Consell Comarcal del Baix Penedès",
+      "municipio": "",
+      "provincia": "Tarragona",
+      "importe": 6373456.28,
+      "importe_formateado": "6.373.456,28 €",
+      "iva_incluido": false,
+      "cpv": [
+        "45213150"
+      ],
+      "categoria": "Reformas y obras",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-02-15",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/bc2a9d0e-2b7b-47c1-a336-e2d2dfeb8d52/300981286"
+    },
+    {
       "id": "16257/2026",
       "titulo": "Servicio integral de asesoría, desarrollo, implantación, integración y mantenimiento del sistema BPWF (Bilbao Port Weather Forecast): Sistema integral de medición, monitorización, modelación y predicción océano-meteorológica para la Autoridad Portuaria de Bilbao.",
       "resumen": "",
@@ -8373,6 +10970,25 @@
       "fecha_limite": "2027-02-19",
       "estado": "Abierta",
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=kIXeg7K1JUiFQ%2FlhRK79lA%3D%3D"
+    },
+    {
+      "id": "1004_0005-CP01-2026-000256",
+      "titulo": "NAVARRO VILLOSLADA_Contrato de obras de ampliación de ala sur",
+      "resumen": "",
+      "organismo": "el director general de Infraestructuras, Digitalización y Servicios Educativos",
+      "municipio": "",
+      "provincia": "Navarra",
+      "importe": 639949.29,
+      "importe_formateado": "639.949,29 €",
+      "iva_incluido": false,
+      "cpv": [
+        "45214000"
+      ],
+      "categoria": "Reformas y obras",
+      "fecha_publicacion": "2026-12-28",
+      "fecha_limite": "2027-02-19",
+      "estado": "Abierta",
+      "url_oficial": "https://hacienda.navarra.es/sicpportal/mtoAnunciosModalidad.aspx?cod=261223133908F9E49AC3"
     },
     {
       "id": "2026/0278",
@@ -8453,6 +11069,26 @@
       "fecha_limite": "2027-03-08",
       "estado": "Abierta",
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Z4LbdQw2a07CfVQHDepjGQ%3D%3D"
+    },
+    {
+      "id": "2026-0462-OOB",
+      "titulo": "El objeto del contrato es la redacción del proyecto constructivo, la ejecución de las obras de la planta potabilizadora de Montcada i Reixac y su puesta en marcha.",
+      "resumen": "",
+      "organismo": "Ens d'Abastament d'Aigua Ter-Llobregat (ATL)",
+      "municipio": "",
+      "provincia": "Barcelona",
+      "importe": 91314235.82,
+      "importe_formateado": "91.314.235,82 €",
+      "iva_incluido": false,
+      "cpv": [
+        "71311000",
+        "45252126"
+      ],
+      "categoria": "Servicios profesionales",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-03-12",
+      "estado": "Abierta",
+      "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/ca7e0ccb-acf1-4eda-8880-32cf8a7479f4/300980814"
     },
     {
       "id": "3.26/06110.0203",
@@ -8681,6 +11317,25 @@
       "fecha_limite": "2027-06-23",
       "estado": "Abierta",
       "url_oficial": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso515404/es_doc/index.html"
+    },
+    {
+      "id": "KM/2023/040",
+      "titulo": "Sistema Dinámico Adquisición realización publicaciones Servicio Central Publicaciones Gobierno Vasco",
+      "resumen": "",
+      "organismo": "Gobierno Vasco-Viceconsejería de Administración y Servicios Generales",
+      "municipio": "",
+      "provincia": "País Vasco",
+      "importe": 2010000.0,
+      "importe_formateado": "2.010.000 €",
+      "iva_incluido": false,
+      "cpv": [
+        "79800000"
+      ],
+      "categoria": "Servicios profesionales",
+      "fecha_publicacion": "2026-12-23",
+      "fecha_limite": "2027-09-22",
+      "estado": "Abierta",
+      "url_oficial": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso421113/es_doc/index.html"
     },
     {
       "id": "34212/2026",
