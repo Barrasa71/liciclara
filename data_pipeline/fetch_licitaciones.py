@@ -20,6 +20,7 @@ import json
 import logging
 import re
 import sys
+import time
 import urllib.error
 import urllib.request
 import warnings
@@ -662,6 +663,31 @@ def descargar_xml(url: str, timeout: int = 25) -> bytes:
         return resp.read()
 
 
+def descargar_xml_con_reintentos(url: str, timeout: int = 45, intentos: int = 3) -> bytes:
+    """Descarga una página del feed reintentando ante fallos transitorios.
+
+    Hasta 3 intentos por página, con esperas de 5 y 10 segundos entre ellos.
+    Si todos fallan, relanza el último error para que el comportamiento
+    actual (registrar el error y, sin licitaciones, salir con código 1
+    gracias a --no-fallback) se mantenga intacto.
+    """
+    for intento in range(1, intentos + 1):
+        try:
+            return descargar_xml(url, timeout=timeout)
+        except Exception as exc:
+            if intento == intentos:
+                raise
+            espera = 5 * (2 ** (intento - 1))
+            logger.warning(
+                "Intento %d/%d de descarga falló (%s); reintento en %d s",
+                intento,
+                intentos,
+                exc,
+                espera,
+            )
+            time.sleep(espera)
+
+
 def parsear_feed_xml(xml_bytes: bytes, hoy: Optional[date] = None) -> Tuple[List[Dict[str, Any]], Optional[str]]:
     """
     Parsea un documento XML ATOM de la PLACSP.
@@ -711,7 +737,7 @@ def descargar_desde_placsp(
                 url_actual,
             )
             try:
-                xml_bytes = descargar_xml(url_actual, timeout=timeout)
+                xml_bytes = descargar_xml_con_reintentos(url_actual, timeout=timeout)
                 lote, next_url = parsear_feed_xml(xml_bytes, hoy=hoy)
                 logger.info(
                     "  → %d licitaciones abiertas encontradas en la página %d",
