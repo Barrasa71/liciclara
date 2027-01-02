@@ -1,7 +1,7 @@
 {
-  "generado_en": "2027-01-01T15:48:13+00:00",
+  "generado_en": "2027-01-02T14:27:28+00:00",
   "fuente": "placsp_atom",
-  "total": 562,
+  "total": 577,
   "licitaciones": [
     {
       "id": "2026JKIR0017",
@@ -468,6 +468,25 @@
       "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/3b0cd155-6f23-4c02-ad9f-37cd481d6bb7/300986640"
     },
     {
+      "id": "2026/CO_CSER/0002",
+      "titulo": "Concesión del servicio de espacios deportivos Kirol Klub en el Complejo Deportivo de Mendizorrotza",
+      "resumen": "",
+      "organismo": "Ayuntamiento de Vitoria-Gasteiz-Concejala-Delegada del Departamento de Deporte, Salud y Cooperación al desarrollo",
+      "municipio": "",
+      "provincia": "Álava",
+      "importe": 575000.0,
+      "importe_formateado": "575.000 €",
+      "iva_incluido": false,
+      "cpv": [
+        "92610000"
+      ],
+      "categoria": "Servicios profesionales",
+      "fecha_publicacion": "2027-01-01",
+      "fecha_limite": "2027-01-08",
+      "estado": "Abierta",
+      "url_oficial": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso769368/es_doc/index.html"
+    },
+    {
       "id": "2026/A/ASC/0673",
       "titulo": "Servicio de asistencia sanitaria de carácter ambulatorio de radiodiagnóstico: ecografía y resonancia magnética nuclear para la población protegida en MAZM.C.S.S.Nº11 en el ámbito territorial de: Yecla (Murcia), Teruel (Teruel) y Villena (Alicante).",
       "resumen": "",
@@ -625,6 +644,25 @@
       "fecha_limite": "2027-01-11",
       "estado": "Abierta",
       "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/2939e758-9cc3-4462-8ed9-da2b467bba9e/300986250"
+    },
+    {
+      "id": "7457/2026",
+      "titulo": "Obras de ampliación del centro ASPRODICO para Centro de Atención Temprana. Proyecto 7 del Plan de Actuación Integrado «Ponteareas, espacio sostenible para crecer y vivir», cofinanciado por el Fondo Europeo de Desarrollo Regional (FEDER).",
+      "resumen": "",
+      "organismo": "Alcaldía del Ayuntamiento de Ponteareas",
+      "municipio": "Ponteareas",
+      "provincia": "Pontevedra",
+      "importe": 316343.87,
+      "importe_formateado": "316.343,87 €",
+      "iva_incluido": false,
+      "cpv": [
+        "45000000"
+      ],
+      "categoria": "Reformas y obras",
+      "fecha_publicacion": "2027-01-01",
+      "fecha_limite": "2027-01-11",
+      "estado": "Abierta",
+      "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=l5vuEFgGeBGLAncw3qdZkA%3D%3D"
     },
     {
       "id": "CONTR 2026 0000364431",
@@ -867,6 +905,26 @@
       "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/178a7269-faac-4ae5-ae2f-a1653fa628ef/300986426"
     },
     {
+      "id": "4791/2026",
+      "titulo": "Diseño, suministro e instalación de 18 áreas de juego infantiles en el municipio de Humanes de Madrid",
+      "resumen": "",
+      "organismo": "Alcaldía del Ayuntamiento de Humanes de Madrid",
+      "municipio": "Humanes de Madrid",
+      "provincia": "Madrid",
+      "importe": 1499388.3,
+      "importe_formateado": "1.499.388,30 €",
+      "iva_incluido": false,
+      "cpv": [
+        "37535200",
+        "45233293"
+      ],
+      "categoria": "Suministros",
+      "fecha_publicacion": "2027-01-01",
+      "fecha_limite": "2027-01-13",
+      "estado": "Abierta",
+      "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=TvXccCWxFTtq1DdmE7eaXg%3D%3D"
+    },
+    {
       "id": "45410/2026 (064/2026)",
       "titulo": "Refugio de sombra plaza de los algodoneros",
       "resumen": "",
@@ -884,6 +942,31 @@
       "fecha_limite": "2027-01-13",
       "estado": "Abierta",
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=zfDIWRAdMNeGCFcHcNGIlQ%3D%3D"
+    },
+    {
+      "id": "4721/2026",
+      "titulo": "Servicios de mantenimiento y conservación de vías públicas y edificios municipales del municipio de Humanes de Madrid",
+      "resumen": "",
+      "organismo": "Alcaldía del Ayuntamiento de Humanes de Madrid",
+      "municipio": "Humanes de Madrid",
+      "provincia": "Madrid",
+      "importe": 1000000.0,
+      "importe_formateado": "1.000.000 €",
+      "iva_incluido": false,
+      "cpv": [
+        "50230000",
+        "45262520",
+        "45233253",
+        "45233228",
+        "45233252",
+        "45233251",
+        "45233200"
+      ],
+      "categoria": "Limpieza y mantenimiento",
+      "fecha_publicacion": "2027-01-01",
+      "fecha_limite": "2027-01-13",
+      "estado": "Abierta",
+      "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=s7pEKGSimYRrSd8H4b2soA%3D%3D"
     },
     {
       "id": "34/26",
@@ -1816,6 +1899,25 @@
       "fecha_limite": "2027-01-14",
       "estado": "Abierta",
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=1u4%2FJpVKXiYeC9GJQOEBkQ%3D%3D"
+    },
+    {
+      "id": "P9100004B-2026/000034-PCAB",
+      "titulo": "Suministro de material informático no inventariable,para los dos próximos años.",
+      "resumen": "",
+      "organismo": "Presidencia del Organismo Provincial de Asistencia Económica y Fiscal (OPAEF)",
+      "municipio": "Sevilla",
+      "provincia": "Sevilla",
+      "importe": 27000.0,
+      "importe_formateado": "27.000 €",
+      "iva_incluido": false,
+      "cpv": [
+        "30237300"
+      ],
+      "categoria": "Informática y tecnología",
+      "fecha_publicacion": "2027-01-01",
+      "fecha_limite": "2027-01-14",
+      "estado": "Abierta",
+      "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Z4hUyqFYZRIl5NjlNci%2BtA%3D%3D"
     },
     {
       "id": "CCV/2026/00922",
@@ -6293,6 +6395,25 @@
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=JsqgoCaLXYHpxJFXpLZ%2B2A%3D%3D"
     },
     {
+      "id": "1DGT2AP00047",
+      "titulo": "Servicio para la adopción de medidas especiales de regulación y ordenación para incrementar la capacidad y la seguridad Vial en las carreteras de la zona de influencia del Centro Nacional de Gestión del Tráfico y de los Centros de Gestión de Tráfico de Levante y Sureste (3 Lotes)",
+      "resumen": "",
+      "organismo": "Dirección General de Tráfico",
+      "municipio": "Madrid",
+      "provincia": "Madrid",
+      "importe": 9421398.0,
+      "importe_formateado": "9.421.398 €",
+      "iva_incluido": false,
+      "cpv": [
+        "50230000"
+      ],
+      "categoria": "Limpieza y mantenimiento",
+      "fecha_publicacion": "2027-01-01",
+      "fecha_limite": "2027-01-25",
+      "estado": "Abierta",
+      "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=7TONuB6bDvBVkTabT%2FRM8A%3D%3D"
+    },
+    {
       "id": "2026/001347",
       "titulo": "La ejecución de las obras contempladas en el Proyecto Básico y de Ejecución de Obras de Construcción de Pabellón Polideportivo Cubierto Parcela Deportiva de Sevilla Este. C/Doctor Miguel Rios Sarmiento s/n.",
       "resumen": "",
@@ -7273,6 +7394,30 @@
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=TqOF4t%2B6CVw7%2B9FIQYNjeQ%3D%3D"
     },
     {
+      "id": "1394/2026",
+      "titulo": "Suministro de vehículos y maquinaria de obras públicas con destino al parque de maquinaria y protección civil de la Diputación provincial de Zamora",
+      "resumen": "",
+      "organismo": "Diputación Provincial de Zamora",
+      "municipio": "Zamora",
+      "provincia": "Zamora",
+      "importe": 1277685.95,
+      "importe_formateado": "1.277.685,95 €",
+      "iva_incluido": false,
+      "cpv": [
+        "34110000",
+        "43221000",
+        "43251000",
+        "34142100",
+        "34144212",
+        "16600000"
+      ],
+      "categoria": "Suministros",
+      "fecha_publicacion": "2027-01-01",
+      "fecha_limite": "2027-01-28",
+      "estado": "Abierta",
+      "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=onMbeHEHVliFQ%2FlhRK79lA%3D%3D"
+    },
+    {
       "id": "SC102612.001",
       "titulo": "Redacción de proyecto y dirección de obra del nuevo edificio de la policía local de Barakaldo.",
       "resumen": "",
@@ -7448,6 +7593,25 @@
       "fecha_limite": "2027-01-28",
       "estado": "Abierta",
       "url_oficial": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso754990/es_doc/index.html"
+    },
+    {
+      "id": "27314/2026",
+      "titulo": "Servicio continuado de fletamento de 2 helicópteros, tripulación y personal de mantenimiento de las aeronaves, con el objetivo de lucha contra incendios forestales asociado al Servicio de Equipos de Intervención y Refuerzo en Incendios Forestales (EIRIF) y de carácter suprainsular.",
+      "resumen": "",
+      "organismo": "Consejería Delegada de Gestión y Planeamiento Territorial y Medioambiental, S.A.",
+      "municipio": "Las Palmas de Gran Canaria",
+      "provincia": "Canarias",
+      "importe": 9153691.2,
+      "importe_formateado": "9.153.691,20 €",
+      "iva_incluido": false,
+      "cpv": [
+        "60442000"
+      ],
+      "categoria": "Transporte y logística",
+      "fecha_publicacion": "2027-01-01",
+      "fecha_limite": "2027-01-29",
+      "estado": "Abierta",
+      "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=qfsHIzFpsKPkY6rls5tG9A%3D%3D"
     },
     {
       "id": "18334/2026",
@@ -7859,6 +8023,26 @@
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=plCKLBdxvA5q1DdmE7eaXg%3D%3D"
     },
     {
+      "id": "2026/00019846N",
+      "titulo": "Suministros y servicios de la Fase 1 de la actualización de la infraestructura del Sistema Informático (SI)",
+      "resumen": "",
+      "organismo": "Alcaldia del Ayuntamiento de Vila-real",
+      "municipio": "Vila-Real",
+      "provincia": "Castellón",
+      "importe": 380500.0,
+      "importe_formateado": "380.500 €",
+      "iva_incluido": false,
+      "cpv": [
+        "30200000",
+        "72600000"
+      ],
+      "categoria": "Informática y tecnología",
+      "fecha_publicacion": "2027-01-01",
+      "fecha_limite": "2027-01-29",
+      "estado": "Abierta",
+      "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=PN%2FZ9xwfdUq7JOCXkOhcDg%3D%3D"
+    },
+    {
       "id": "5043/2026",
       "titulo": "Servicio de implantación y soporte de una plataforma de administración electrónica en modalidad SaaS",
       "resumen": "",
@@ -8142,6 +8326,27 @@
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=aMIfb%2FZfRZC7JOCXkOhcDg%3D%3D"
     },
     {
+      "id": "8340/2026 POSRECURSO BIS",
+      "titulo": "Contrato de Suministro de \"uniformidad de complementos para el personal de la policía local del Ayuntamiento de Tacoronte (por lotes)\".",
+      "resumen": "",
+      "organismo": "Junta de Gobierno del Ayuntamiento de Tacoronte",
+      "municipio": "Tacoronte",
+      "provincia": "Santa Cruz de Tenerife",
+      "importe": 154904.0,
+      "importe_formateado": "154.904 €",
+      "iva_incluido": false,
+      "cpv": [
+        "35811200",
+        "35200000",
+        "35815100"
+      ],
+      "categoria": "Suministros",
+      "fecha_publicacion": "2027-01-01",
+      "fecha_limite": "2027-01-29",
+      "estado": "Abierta",
+      "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=aFOTmWTxaZkeIBJRHQiPkQ%3D%3D"
+    },
+    {
       "id": "2026/EA15/00004109",
       "titulo": "Contratación de los servicios auxiliares de cocina para los offices de las cafeterías del Grupo de Apoyo y Grupo de Seguridad de la Agrupación del Cuartel General del Ejército del Aire y del Espacio.",
       "resumen": "",
@@ -8238,6 +8443,26 @@
       "fecha_limite": "2027-01-29",
       "estado": "Abierta",
       "url_oficial": "https://contractaciopublica.cat/ca/detall-publicacio/ee6f2253-4793-4c76-8079-17e8834426a0/300985526"
+    },
+    {
+      "id": "PSS/2026/0000135703",
+      "titulo": "Servicio de limpieza del Archivo General de Extremadura",
+      "resumen": "",
+      "organismo": "Consejería de Cultura, Turismo y Deportes",
+      "municipio": "Mérida",
+      "provincia": "Badajoz",
+      "importe": 98125.51,
+      "importe_formateado": "98.125,51 €",
+      "iva_incluido": false,
+      "cpv": [
+        "90911200",
+        "90922000"
+      ],
+      "categoria": "Limpieza y mantenimiento",
+      "fecha_publicacion": "2027-01-01",
+      "fecha_limite": "2027-01-29",
+      "estado": "Abierta",
+      "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=dlWXcc8e60lrSd8H4b2soA%3D%3D"
     },
     {
       "id": "B032-2026-00024",
@@ -8988,6 +9213,25 @@
       "fecha_limite": "2027-02-01",
       "estado": "Abierta",
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=RM7i71u%2ByBgzjChw4z%2FXvw%3D%3D"
+    },
+    {
+      "id": "2026036",
+      "titulo": "Suministro de licencias, suscripciones y soportes, y la prestación de servicios de mantenimiento, operación y ciberseguridad de la infraestructura de comunicaciones y seguridad de SPRI",
+      "resumen": "",
+      "organismo": "SPRI-Agencia Vasca de Desarrollo Empresarial-Director General",
+      "municipio": "",
+      "provincia": "Bizkaia",
+      "importe": 800000.0,
+      "importe_formateado": "800.000 €",
+      "iva_incluido": false,
+      "cpv": [
+        "79980000"
+      ],
+      "categoria": "Servicios profesionales",
+      "fecha_publicacion": "2027-01-01",
+      "fecha_limite": "2027-02-01",
+      "estado": "Abierta",
+      "url_oficial": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso777228/es_doc/index.html"
     },
     {
       "id": "CONTR 2026 36637",
@@ -10856,6 +11100,25 @@
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=U4FUGAk%2Fuy8tm4eBPtV6eQ%3D%3D"
     },
     {
+      "id": "SER/2026/0000246388",
+      "titulo": "Redacción del estudio informativo denominado Vía Litoral. Fase Plaza de España - Conexión con la Autopista TF-1.",
+      "resumen": "",
+      "organismo": "Consejería de Obras Públicas, Vivienda y Movilidad del Gobierno de Canarias",
+      "municipio": "Las Palmas de Gran Canaria",
+      "provincia": "Canarias",
+      "importe": 926942.9,
+      "importe_formateado": "926.942,90 €",
+      "iva_incluido": false,
+      "cpv": [
+        "71311210"
+      ],
+      "categoria": "Servicios profesionales",
+      "fecha_publicacion": "2027-01-01",
+      "fecha_limite": "2027-02-15",
+      "estado": "Abierta",
+      "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Us7oOySGR7f10HRJw8TEnQ%3D%3D"
+    },
+    {
       "id": "3DGT6J000058",
       "titulo": "Obra de adecuación de las pistas de exámenes de conducción y reparación del edificio de la Jefatura Provincial de Tráfico de Murcia.",
       "resumen": "",
@@ -10873,6 +11136,25 @@
       "fecha_limite": "2027-02-15",
       "estado": "Abierta",
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Ie%2FQ5QLeAY19Zh%2FyRJgM8w%3D%3D"
+    },
+    {
+      "id": "SER/2026/0000245123",
+      "titulo": "Redaccion del proyecto de construccion Falso Tunel en la Carretera GM-1 de Agulo.",
+      "resumen": "",
+      "organismo": "Dirección General de Infraestructura Viaria del Gobierno de Canarias",
+      "municipio": "Las Palmas de Gran Canaria",
+      "provincia": "Canarias",
+      "importe": 268432.29,
+      "importe_formateado": "268.432,29 €",
+      "iva_incluido": false,
+      "cpv": [
+        "71311210"
+      ],
+      "categoria": "Servicios profesionales",
+      "fecha_publicacion": "2027-01-01",
+      "fecha_limite": "2027-02-15",
+      "estado": "Abierta",
+      "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=B%2B4UmTPieQ9rSd8H4b2soA%3D%3D"
     },
     {
       "id": "AMSUM/2026/0000212559",
@@ -11107,6 +11389,26 @@
       "fecha_limite": "2027-03-11",
       "estado": "Abierta",
       "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=sCywe8OCNHCopEMYCmrbmw%3D%3D"
+    },
+    {
+      "id": "LIC-13218",
+      "titulo": "Contratación de las obras de remodelación de la planta segunda y del ala de Alcalá de la planta principal del Edificio Tradicional de Cibeles.",
+      "resumen": "",
+      "organismo": "Banco de España",
+      "municipio": "Madrid",
+      "provincia": "Madrid",
+      "importe": 12210000.0,
+      "importe_formateado": "12.210.000 €",
+      "iva_incluido": false,
+      "cpv": [
+        "45454000",
+        "45453100"
+      ],
+      "categoria": "Reformas y obras",
+      "fecha_publicacion": "2027-01-01",
+      "fecha_limite": "2027-03-12",
+      "estado": "Abierta",
+      "url_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Im%2BBn7eC7OicCF8sV%2BqtYA%3D%3D"
     },
     {
       "id": "LIC-13067",
